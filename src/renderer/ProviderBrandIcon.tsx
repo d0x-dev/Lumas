@@ -28,6 +28,7 @@ export const PROVIDER_SUMMARIES: Partial<Record<ProviderKind, string>> = {
   vercel: "Vercel's multi-provider AI gateway.",
   deepseek: 'DeepSeek chat, coding and reasoning models.',
   groq: 'Ultra-low-latency LPU inference for open models.',
+  pollinations: 'Free and unlimited AI image generation with Flux, Turbo and Anime.',
   xai: 'Grok frontier chat, vision and reasoning models.',
   mistral: 'Mistral Large, Small and Pixtral models.',
   mistral_codestral: 'Dedicated Codestral code completion & FIM API.',
@@ -90,6 +91,8 @@ function getBrandTone(kind: ProviderKind): BrandTone {
       return { bg: '#142442', fg: '#5aa2ff', border: '#244178' }
     case 'groq':
       return { bg: '#2c1714', fg: '#f55036', border: '#4d2620' }
+    case 'pollinations':
+      return { bg: '#181226', fg: '#b388ff', border: '#3b2b5c' }
     case 'xai':
       return { bg: '#111113', fg: '#ffffff', border: '#2c2c31' }
     case 'mistral':
@@ -273,6 +276,13 @@ function renderBrandMark(kind: ProviderKind, name: string): ReactNode {
           <path d="M50 10 A40 40 0 1 0 88.5 60.5" stroke="currentColor" strokeWidth="11" strokeLinecap="round" />
           <path d="M55 21 C56 37 62 43 78 44 C62 45 56 51 55 67 C54 51 48 45 32 44 C48 43 54 37 55 21 Z" fill="currentColor" />
           <circle cx="81" cy="21" r="7" fill="currentColor" />
+        </svg>
+      )
+    case 'pollinations':
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12" />
         </svg>
       )
     case 'custom':

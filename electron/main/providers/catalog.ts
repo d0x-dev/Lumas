@@ -152,6 +152,7 @@ const PRESET_OVERRIDES: Partial<Record<ProviderKind, Partial<Omit<ProviderPreset
   llamacpp: { normalizeV1: true, reasoningStyle: { mode: 'llamacpp_budget' } },
   ollama: { normalizeV1: true, reasoningStyle: { mode: 'effort', disabledValue: 'none', enabledValue: 'high' }, listing: { mode: 'ollama' }, reasoningDeltaPrimary: 'reasoning' },
   groq: { reasoningStyle: { mode: 'effort', disabledValue: 'none', enabledValue: 'medium' } },
+  pollinations: { reasoningStyle: { mode: 'none' }, listing: { mode: 'none' } },
 }
 
 export const PROVIDER_CATALOG: Record<ProviderKind, ProviderPreset> = Object.fromEntries(

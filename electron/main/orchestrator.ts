@@ -2612,7 +2612,7 @@ export class AgentOrchestrator {
           const openaiConfig = openaiProv?.apiKey ? { baseUrl: openaiProv.record.baseUrl, apiKey: openaiProv.apiKey } : undefined
 
           const pollProv = allProviders
-            .filter(p => p.enabled && (p.name.toLowerCase().includes('pollination') || p.baseUrl.includes('pollinations')))
+            .filter(p => p.enabled && (p.kind === 'pollinations' || p.id === 'preset-pollinations' || p.name.toLowerCase().includes('pollination') || p.baseUrl.includes('pollinations')))
             .map(p => this.db.getDecryptedProvider(p.id))
             .find(p => Boolean(p?.apiKey))
           const pollinationsApiKey = pollProv?.apiKey || process.env.POLLINATIONS_API_KEY

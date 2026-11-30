@@ -127,7 +127,7 @@ async function tryGeminiImagen(
 }
 
 /**
- * Attempt to generate an image using OpenAI / OpenAI-compatible endpoint (DALL-E 3).
+ * Attempt to generate an image using OpenAI / OpenAI-compatible endpoint (DALL-E 3 or DALL-E 2).
  */
 async function tryOpenAICompatible(
   prompt: string,
@@ -136,58 +136,64 @@ async function tryOpenAICompatible(
   aspectRatio: string,
   signal?: AbortSignal,
 ): Promise<{ buffer: Buffer; mimeType: string; modelName: string } | null> {
-  try {
-    const cleanBase = baseUrl.replace(/\/+$/, '')
-    const url = `${cleanBase}/images/generations`
-    const size = aspectRatio === '16:9' ? '1792x1024' : aspectRatio === '9:16' ? '1024x1792' : '1024x1024'
+  const models = ['dall-e-3', 'dall-e-2']
+  for (const model of models) {
+    if (signal?.aborted) return null
+    try {
+      const cleanBase = baseUrl.replace(/\/+$/, '')
+      const url = `${cleanBase}/images/generations`
+      const size = model === 'dall-e-3'
+        ? (aspectRatio === '16:9' ? '1792x1024' : aspectRatio === '9:16' ? '1024x1792' : '1024x1024')
+        : '1024x1024'
 
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${apiKey}`,
-      },
-      body: JSON.stringify({
-        prompt,
-        model: 'dall-e-3',
-        n: 1,
-        size,
-        response_format: 'b64_json',
-      }),
-      signal,
-    })
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${apiKey}`,
+        },
+        body: JSON.stringify({
+          prompt,
+          model,
+          n: 1,
+          size,
+          response_format: 'b64_json',
+        }),
+        signal,
+      })
 
-    if (res.ok) {
-      const data = await res.json() as Record<string, unknown>
-      const dataArr = data?.data as Array<Record<string, unknown>> | undefined
-      const b64 = dataArr?.[0]?.b64_json
-      if (typeof b64 === 'string' && b64.length > 500) {
-        return {
-          buffer: Buffer.from(b64, 'base64'),
-          mimeType: 'image/png',
-          modelName: 'dall-e-3',
-        }
-      }
-      const imgUrl = dataArr?.[0]?.url
-      if (typeof imgUrl === 'string') {
-        const imgRes = await fetch(imgUrl, { signal })
-        if (imgRes.ok) {
+      if (res.ok) {
+        const data = await res.json() as Record<string, unknown>
+        const dataArr = data?.data as Array<Record<string, unknown>> | undefined
+        const b64 = dataArr?.[0]?.b64_json
+        if (typeof b64 === 'string' && b64.length > 500) {
           return {
-            buffer: Buffer.from(await imgRes.arrayBuffer()),
+            buffer: Buffer.from(b64, 'base64'),
             mimeType: 'image/png',
-            modelName: 'dall-e-3',
+            modelName: model,
+          }
+        }
+        const imgUrl = dataArr?.[0]?.url
+        if (typeof imgUrl === 'string') {
+          const imgRes = await fetch(imgUrl, { signal })
+          if (imgRes.ok) {
+            return {
+              buffer: Buffer.from(await imgRes.arrayBuffer()),
+              mimeType: 'image/png',
+              modelName: model,
+            }
           }
         }
       }
+    } catch {
+      // Continue to next model
     }
-  } catch {
-    // Fail over to next engine
   }
   return null
 }
 
 /**
- * Generate an image via Pollinations with smart 402/503 cooldown auto-wait.
+ * Generate an image via Pollinations with smart 402/503 cooldown live auto-wait and multi-attempt retries.
  */
 async function tryPollinations(
   prompt: string,
@@ -213,8 +219,8 @@ async function tryPollinations(
   const baseUrl = apiKey ? 'https://gen.pollinations.ai/image' : 'https://image.pollinations.ai/prompt'
   const url = `${baseUrl}/${encodeURIComponent(prompt)}?width=${width}&height=${height}&model=${model}&nologo=true&seed=${seed}${keyParam}`
 
-  // If rate-limited (402/503), read cooldown time and wait before retry
-  for (let attempt = 0; attempt < 2; attempt++) {
+  const maxAttempts = apiKey ? 2 : 4
+  for (let attempt = 0; attempt < maxAttempts; attempt++) {
     if (signal?.aborted) return null
     try {
       const res = await fetch(url, { headers, signal })
@@ -226,19 +232,33 @@ async function tryPollinations(
       }
 
       if (res.status === 402 || res.status === 503) {
-        const errText = await res.text()
-        const match = /Retry after (\d+)s/i.exec(errText)
-        let waitSec = match ? parseInt(match[1], 10) + 1 : 8
-        waitSec = Math.max(3, Math.min(waitSec, 45))
-
-        if (attempt === 0 && !signal?.aborted) {
-          onStatus?.(`Free rate limit cooldown active. Retrying image generation in ${waitSec}s…`)
-          await new Promise((resolve) => setTimeout(resolve, waitSec * 1000))
-          continue
+        if (attempt >= maxAttempts - 1) return null
+        let waitSec = 12
+        try {
+          const errText = await res.text()
+          const match = /Retry after (\d+)s/i.exec(errText)
+          if (match) {
+            waitSec = parseInt(match[1], 10) + 2
+          }
+        } catch {
+          // ignore
         }
+        waitSec = Math.max(3, Math.min(waitSec, 50))
+
+        for (let s = waitSec; s > 0; s--) {
+          if (signal?.aborted) return null
+          onStatus?.(`Free rate limit cooldown active: retrying in ${s}s…`)
+          await new Promise((resolve) => setTimeout(resolve, 1000))
+        }
+        continue
       }
     } catch {
       if (signal?.aborted) return null
+      if (attempt < maxAttempts - 1) {
+        onStatus?.('Connection interrupted, retrying in 2s…')
+        await new Promise((resolve) => setTimeout(resolve, 2000))
+        continue
+      }
     }
   }
   return null
@@ -355,7 +375,7 @@ export async function generateImage(options: GenerateImageOptions): Promise<Gene
 
   if (!imageBuffer) {
     throw new Error(
-      'Image generation service reached its temporary rate limit (1 image every 45s per IP on the free tier). Please wait 30 seconds and try again, or connect a Gemini / OpenAI API key in Providers for unlimited instant generations.',
+      'Image generation rate limit reached (1 image every 45s per IP on the free tier). To get instant unlimited generations without waiting, add a free Pollinations API key from https://enter.pollinations.ai under Settings > Providers > Pollinations AI, or connect a Gemini / OpenAI API key.',
     )
   }
 

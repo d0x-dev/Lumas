@@ -13,6 +13,7 @@ export type ProviderKind =
   | 'openrouter'
   | 'deepseek'
   | 'groq'
+  | 'pollinations'
   | 'together'
   | 'fireworks'
   | 'mistral'
@@ -106,6 +107,18 @@ export const PROVIDER_PRESETS: readonly ProviderPresetMeta[] = [
     requiresApiKey: true,
     websiteUrl: 'https://openrouter.ai/',
     credentialUrl: 'https://openrouter.ai/keys',
+  },
+  {
+    kind: 'pollinations',
+    label: 'Pollinations AI',
+    category: 'cloud',
+    protocol: 'openai',
+    defaultBaseUrl: 'https://gen.pollinations.ai/image',
+    defaultModelId: 'flux',
+    requiresApiKey: true,
+    websiteUrl: 'https://pollinations.ai/',
+    credentialUrl: 'https://enter.pollinations.ai/keys',
+    setupNote: 'Optional free API key for instant, unlimited image generation without IP rate limits.',
   },
   {
     kind: 'groq',
