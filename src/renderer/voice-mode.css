@@ -1,0 +1,74 @@
+/* The voice dock shares the chat composer's width and stays in normal layout. */
+.voice-open.is-empty.chat-column { padding-bottom: 0; }
+.voice-open.is-empty.chat-column > .composer-area { margin-bottom: clamp(15px, 2.2vh, 26px); }
+.voice-open.is-empty .session-start-heading { margin: auto 16px; padding-block: min(3vh, 20px); }
+.voice-panel {
+  container-type: inline-size;
+  position: relative;
+  margin: 0 clamp(0px, 2vw, 32px) -1px;
+  border: 1px solid #292931;
+  border-radius: 16px 16px 0 0;
+  background: #121217;
+  color: #f3f3f5;
+  font: inherit;
+  color-scheme: dark;
+}
+.voice-panel + .composer { position: relative; }
+.voice-toolbar, .voice-heading, .voice-controls, .voice-panel button {
+  display: flex; align-items: center;
+}
+.voice-toolbar { gap: 12px; min-height: 49px; padding: 6px 10px 6px 14px; }
+.voice-heading { gap: 8px; flex: none; font-size: 13px; }
+.voice-heading > svg { color: #6599ff; }
+.voice-duration { color: #a4a4ae; font-size: 12px; font-variant-numeric: tabular-nums; }
+.voice-status { flex: 1; min-width: 0; }
+.voice-status strong { display: block; font-size: 12px; font-weight: 450; color: #aaaab7; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.voice-controls { gap: 5px; flex: none; }
+.voice-panel button {
+  justify-content: center; gap: 4px; min-height: 31px; padding: 0 9px;
+  border: 0; border-radius: 18px; background: #27272c; color: #d6d6de; font: inherit; font-size: 12px;
+}
+.voice-controls > button:not(.voice-end) { width: 31px; padding: 0; }
+.voice-controls svg { width: 15px; height: 15px; }
+.voice-panel button:hover { background: #35353c; color: white; }
+.voice-panel button:focus-visible, .voice-panel select:focus-visible { outline: 2px solid #88adff; outline-offset: 2px; }
+.voice-controls button[aria-pressed=true] { background: #493138; color: #ffb5b5; }
+.voice-panel .voice-collapse { background: transparent; }
+.voice-panel .voice-end { background: #c53d43; color: white; font-weight: 650; margin-left: 3px; }
+.voice-panel .voice-end:hover { background: #d74b50; }
+.voice-settings { position: relative; }
+.voice-settings-menu {
+  position: absolute; z-index: 5; bottom: calc(100% + 10px); right: 0; width: 228px;
+  max-width: 74cqw; padding: 12px; border-radius: 12px; border: 1px solid #393940;
+  background: #202026; color: #eeeef2; box-shadow: 0 8px 28px #0005;
+}
+.voice-settings-menu label { display: grid; gap: 6px; font-size: 12px; }
+.voice-settings-menu select { color: inherit; font: inherit; background: #292930; border: 1px solid #484852; border-radius: 6px; padding: 6px; }
+.voice-settings-menu small { display: block; margin-top: 8px; color: #b6b6c0; overflow-wrap: anywhere; }
+.voice-captions {
+  height: clamp(76px, 21vh, 211px); padding: clamp(10px, 1.6vh, 18px) clamp(12px, 1.8vw, 24px);
+  overflow: auto; overscroll-behavior: contain; scrollbar-width: thin;
+  border-top: 1px solid #26262c;
+  background: radial-gradient(ellipse 79% 65% at 64% 114%, #263958 0%, #161c2b 53%, transparent 100%), linear-gradient(#131317, #101117);
+}
+.voice-captions section + section { margin-top: 12px; }
+.voice-captions section > strong { color: #aaaab7; font-size: 11px; font-weight: 550; }
+.voice-captions p { margin: 2px 0 0; font-size: clamp(13px, 1.3vw, 16px); line-height: 1.45; overflow-wrap: anywhere; white-space: pre-wrap; }
+.voice-approval, .voice-warning { margin: 0 12px 8px; padding: 9px 12px; border: 1px solid #44444e; border-radius: 10px; font-size: 13px; overflow-wrap: anywhere; }
+.voice-approval small { display: block; color: #bbbcc5; margin-top: 4px; }
+.voice-approval pre { margin: 6px 0; max-height: 10vh; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.voice-approval > div { display: flex; justify-content: flex-end; gap: 6px; }
+.voice-approval .voice-primary { background: #d7e3ff; color: #16223a; }
+.voice-warning { border-color: #9c565d; max-height: 12vh; overflow-y: auto; }
+.voice-warning button { margin-top: 5px; }
+.voice-panel:has(.voice-approval) .voice-captions, .voice-panel:has(.voice-warning) .voice-captions { height: clamp(42px, 8vh, 82px); }
+@container (max-width: 480px) {
+  .voice-toolbar { gap: 6px; padding-inline: 7px; }
+  .voice-controls { gap: 3px; }
+  .voice-heading { gap: 5px; }
+}
+@container (max-width: 330px) {
+  .voice-toolbar { flex-wrap: wrap; }
+  .voice-status { flex-basis: 50%; }
+  .voice-controls { margin-left: auto; }
+}

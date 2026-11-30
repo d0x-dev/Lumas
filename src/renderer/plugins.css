@@ -1,0 +1,31 @@
+.plugin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; }
+.plugin-card { display: flex; flex-direction: column; align-items: flex-start; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.plugin-card-title, .plugin-account-row, .plugin-empty { display: flex; align-items: center; gap: 10px; }
+.plugin-card h3 { margin: 0; font-size: 15px; font-weight: 600; }
+.plugin-card p, .plugin-help, .plugin-disconnect p { color: var(--text-soft); font-size: 13px; line-height: 1.5; }
+.plugin-card p { margin: 12px 0 16px; }
+.plugin-card .sk-button { margin-top: auto; }
+.plugin-brand { flex: 0 0 auto; object-fit: contain; border-radius: 7px; background: #fff; padding: 3px; }
+.plugin-filters, .plugin-detail-footer, .plugin-card-actions, .plugin-detail-row { display: flex; align-items: center; gap: 12px; }
+.plugin-filters { margin: 12px 0 16px; flex-wrap: wrap; }
+.plugin-filters .sk-search { flex: 1; min-width: 180px; }
+.plugin-filters select { max-width: 100%; background: var(--panel); color: var(--text); font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 7px; }
+.plugin-card-actions { margin-top: auto; flex-wrap: wrap; }
+.plugin-card-actions .sk-link { margin: 0; }
+.plugin-detail h3 { font-size: 14px; margin: 20px 0 8px; }
+.plugin-detail small, .plugin-filters + small { color: var(--text-soft); }
+.plugin-detail-row { justify-content: space-between; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+.plugin-detail-row > div { min-width: 0; }
+.plugin-detail-row small { display: block; margin-top: 3px; overflow-wrap: anywhere; }
+.plugin-detail-row a { color: inherit; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.plugin-detail-row .sk-button { flex-shrink: 0; }
+.plugin-detail-footer { justify-content: space-between; margin-top: 18px; }
+.plugin-detail-footer, .plugin-open-codex { flex-wrap: wrap; }
+.plugin-open-codex { display: flex; align-items: center; gap: 7px; }
+.plugin-open-codex select { background: var(--panel); color: var(--text-soft); border: 1px solid var(--line); border-radius: 6px; padding: 5px; }
+.plugin-account-list li { display: block; padding: 10px 0; }
+.plugin-account-row { flex-wrap: wrap; }
+.plugin-account-row .sk-copy { flex: 1; min-width: 100px; }
+.plugin-empty { padding: 16px; border: 1px dashed var(--line-strong); border-radius: 10px; color: var(--muted); font-size: 13px; }
+.plugin-disconnect { padding: 6px 0; }
+.plugin-external { display: inline-flex; align-items: center; gap: 5px; color: var(--text-soft); font-size: 13px; text-underline-offset: 3px; }

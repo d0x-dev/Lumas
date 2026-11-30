@@ -1,0 +1,27 @@
+.chat-attachments { display: flex; flex-wrap: wrap; gap: 7px; margin: 7px 0; }
+.chat-attachment { display: flex; min-width: 0; max-width: min(260px, 95%); align-items: center; gap: 6px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: 9px; padding: 4px 8px 4px 5px; color: var(--text-soft); font-size: 12px; transition: border-color .14s, background .14s; }
+.chat-attachment.is-image { padding: 3px 6px 3px 3px; }
+.chat-attachment.is-image:hover { border-color: var(--dim); background: var(--surface-raised); }
+.chat-attachment-trigger { display: flex; min-width: 0; flex: 1 1 auto; align-items: center; gap: 8px; border: 0; background: transparent; color: inherit; font: inherit; padding: 1px 4px 1px 1px; border-radius: 6px; cursor: zoom-in; text-align: left; }
+.chat-attachment-trigger:hover { color: var(--text); }
+.chat-attachment-name { min-width: 0; flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chat-attachment-zoom { flex-shrink: 0; color: var(--dim); opacity: 0; transition: opacity .14s; }
+.chat-attachment-trigger:hover .chat-attachment-zoom, .chat-attachment-trigger:focus-visible .chat-attachment-zoom { opacity: 1; }
+.chat-attachment .attachment-remove { display: grid; place-items: center; border: 0; background: transparent; color: var(--muted); border-radius: 5px; padding: 0; width: 24px; height: 24px; flex-shrink: 0; }
+.chat-attachment .attachment-remove:hover { background: var(--surface-raised); color: var(--text); }
+.chat-attachment .image-thumb { width: 38px; height: 38px; flex-shrink: 0; overflow: hidden; background: var(--panel); border-radius: 6px; display: grid; place-items: center; color: var(--muted); }
+.image-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.image-preview-backdrop { z-index: 60; padding: 20px; background: rgba(5, 7, 5, .82); }
+.image-preview-modal { width: min(92vw, 1120px); max-height: 90vh; display: flex; flex-direction: column; overflow: hidden; background: var(--surface-soft); border: 1px solid var(--line-strong); border-radius: 13px; box-shadow: var(--shadow); }
+.image-preview-header { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 11px 14px; border-bottom: 1px solid var(--line); background: var(--panel); }
+.image-preview-title { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+.image-preview-title strong { font-size: 13px; font-weight: 500; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.image-preview-title small { flex: 0 0 auto; font: 10px var(--mono); color: var(--muted); }
+.image-preview-stage { flex: 1 1 auto; min-height: 220px; display: grid; place-items: center; overflow: auto; padding: 14px; background: var(--sidebar); }
+.image-preview-stage img { display: block; max-width: 100%; max-height: calc(90vh - 82px); width: auto; height: auto; object-fit: contain; border-radius: 7px; border: 1px solid var(--line); }
+.image-preview-status { display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--muted); font-size: 12px; }
+
+.markdown-image-btn { display: inline-block; max-width: 100%; padding: 0; margin: 8px 0; border: 1px solid var(--line-strong); border-radius: 9px; overflow: hidden; background: var(--surface); cursor: zoom-in; }
+.markdown-image-btn:hover { border-color: var(--dim); }
+.markdown-image-btn img { display: block; max-width: 100%; max-height: 420px; object-fit: contain; }

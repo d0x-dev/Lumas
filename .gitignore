@@ -1,0 +1,11 @@
+node_modules/
+out/
+release/
+dist/
+asar-extracted/
+release-build/
+build/voice/
+*.log
+.env*
+!*.env.example
+.lumas-bridge-token

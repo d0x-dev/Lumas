@@ -1,0 +1,2937 @@
+[
+  {
+    "id": "adobe",
+    "name": "Adobe",
+    "category": "Creativity",
+    "description": "Design, combine, and edit",
+    "icon": "./plugin-icons/adobe.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/adobe",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "adobe-batch-edit-photos",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/adobe/skills/adobe-batch-edit-photos/SKILL.md"
+      },
+      {
+        "name": "adobe-create-mockups",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/adobe/skills/adobe-create-mockups/SKILL.md"
+      },
+      {
+        "name": "adobe-create-social-variations",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/adobe/skills/adobe-create-social-variations/SKILL.md"
+      },
+      {
+        "name": "adobe-design-from-template",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/adobe/skills/adobe-design-from-template/SKILL.md"
+      },
+      {
+        "name": "adobe-edit-quick-cut",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/adobe/skills/adobe-edit-quick-cut/SKILL.md"
+      },
+      {
+        "name": "adobe-retouch-portraits",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/adobe/skills/adobe-retouch-portraits/SKILL.md"
+      }
+    ],
+    "servers": []
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable",
+    "category": "Productivity",
+    "description": "Add structured data to ChatGPT",
+    "icon": "./plugin-icons/airtable.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/airtable",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "airtable-cli",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/airtable/skills/airtable-cli/SKILL.md"
+      },
+      {
+        "name": "airtable-filters",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/airtable/skills/airtable-filters/SKILL.md"
+      },
+      {
+        "name": "airtable-overview",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/airtable/skills/airtable-overview/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "airtable",
+        "transport": "http",
+        "url": "https://mcp.airtable.com/mcp"
+      }
+    ]
+  },
+  {
+    "id": "atlassian-rovo",
+    "name": "Atlassian Rovo",
+    "category": "Productivity",
+    "description": "Manage Jira and Confluence",
+    "icon": "./plugin-icons/atlassian-rovo.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/atlassian-rovo",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "atlassian-rovo",
+        "transport": "http",
+        "url": "https://mcp.atlassian.com/v1/mcp/authv2"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "aws-core",
+    "name": "AWS Core",
+    "category": "Developer Tools",
+    "description": "AWS agent plugin with skills and MCP servers",
+    "icon": "./plugin-icons/aws-core.png",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/tree/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core",
+    "marketplace": "openai-api-curated",
+    "skills": [
+      {
+        "name": "amazon-bedrock",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/amazon-bedrock/SKILL.md"
+      },
+      {
+        "name": "aws-ai-ml",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-ai-ml/SKILL.md"
+      },
+      {
+        "name": "aws-auth",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-auth/SKILL.md"
+      },
+      {
+        "name": "aws-billing-and-cost-management",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-billing-and-cost-management/SKILL.md"
+      },
+      {
+        "name": "aws-cdk-blocks",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-cdk-blocks/SKILL.md"
+      },
+      {
+        "name": "aws-cdk",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-cdk/SKILL.md"
+      },
+      {
+        "name": "aws-cloudformation",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-cloudformation/SKILL.md"
+      },
+      {
+        "name": "aws-compute",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-compute/SKILL.md"
+      },
+      {
+        "name": "aws-containers",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-containers/SKILL.md"
+      },
+      {
+        "name": "aws-database",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-database/SKILL.md"
+      },
+      {
+        "name": "aws-deployment",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-deployment/SKILL.md"
+      },
+      {
+        "name": "aws-emulator",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-emulator/SKILL.md"
+      },
+      {
+        "name": "aws-iam",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-iam/SKILL.md"
+      },
+      {
+        "name": "aws-investigation",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-investigation/SKILL.md"
+      },
+      {
+        "name": "aws-messaging-and-streaming",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-messaging-and-streaming/SKILL.md"
+      },
+      {
+        "name": "aws-networking",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-networking/SKILL.md"
+      },
+      {
+        "name": "aws-observability",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-observability/SKILL.md"
+      },
+      {
+        "name": "aws-sdk-js-v3-usage",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-sdk-js-v3-usage/SKILL.md"
+      },
+      {
+        "name": "aws-sdk-python-usage",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-sdk-python-usage/SKILL.md"
+      },
+      {
+        "name": "aws-sdk-swift-usage",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-sdk-swift-usage/SKILL.md"
+      },
+      {
+        "name": "aws-secrets-manager",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-secrets-manager/SKILL.md"
+      },
+      {
+        "name": "aws-security",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-security/SKILL.md"
+      },
+      {
+        "name": "aws-serverless",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-serverless/SKILL.md"
+      },
+      {
+        "name": "aws-storage",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-storage/SKILL.md"
+      },
+      {
+        "name": "aws-well-architected-review",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/aws-well-architected-review/SKILL.md"
+      },
+      {
+        "name": "launch-with-aws",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/launch-with-aws/SKILL.md"
+      },
+      {
+        "name": "signing-in-to-aws",
+        "url": "https://raw.githubusercontent.com/aws/agent-toolkit-for-aws/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core/skills/signing-in-to-aws/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "aws-mcp",
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "--from",
+          "git+https://github.com/aws/mcp-proxy-for-aws@a5dd25e0ad99d0d874f2b779435b12b10932eae7",
+          "mcp-proxy-for-aws",
+          "https://aws-mcp.us-east-1.api.aws/mcp",
+          "--skip-auth",
+          "--metadata",
+          "INSTALL_SOURCE=agent-toolkit-core"
+        ]
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "boltz-api-cli",
+    "name": "Boltz",
+    "category": "Scientific Research",
+    "description": "Predict structures, screen molecules and proteins, and design binders",
+    "icon": "./plugin-icons/boltz-api-cli.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/boltz-api-cli",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "browser",
+    "name": "Browser",
+    "description": "Control the in-app browser",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-bundled",
+    "icon": "./plugin-icons/browser.png",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "build-ios-apps",
+    "name": "Build iOS Apps",
+    "category": "Developer Tools",
+    "description": "Build, refine, and debug iOS apps with App Intents, SwiftUI, and Xcode workflows",
+    "icon": "./plugin-icons/build-ios-apps.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "ios-app-intents",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps/skills/ios-app-intents/SKILL.md"
+      },
+      {
+        "name": "ios-debugger-agent",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps/skills/ios-debugger-agent/SKILL.md"
+      },
+      {
+        "name": "ios-ettrace-performance",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps/skills/ios-ettrace-performance/SKILL.md"
+      },
+      {
+        "name": "ios-memgraph-leaks",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps/skills/ios-memgraph-leaks/SKILL.md"
+      },
+      {
+        "name": "ios-simulator-browser",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps/skills/ios-simulator-browser/SKILL.md"
+      },
+      {
+        "name": "swiftui-liquid-glass",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps/skills/swiftui-liquid-glass/SKILL.md"
+      },
+      {
+        "name": "swiftui-performance-audit",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps/skills/swiftui-performance-audit/SKILL.md"
+      },
+      {
+        "name": "swiftui-ui-patterns",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps/skills/swiftui-ui-patterns/SKILL.md"
+      },
+      {
+        "name": "swiftui-view-refactor",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps/skills/swiftui-view-refactor/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "xcodebuildmcp",
+        "transport": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "xcodebuildmcp@latest",
+          "mcp"
+        ]
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "build-macos-apps",
+    "name": "Build macOS Apps",
+    "category": "Developer Tools",
+    "description": "Build, debug, instrument, and implement macOS apps with SwiftUI and AppKit guidance",
+    "icon": "./plugin-icons/build-macos-apps.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "appkit-interop",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/skills/appkit-interop/SKILL.md"
+      },
+      {
+        "name": "build-run-debug",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/skills/build-run-debug/SKILL.md"
+      },
+      {
+        "name": "liquid-glass",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/skills/liquid-glass/SKILL.md"
+      },
+      {
+        "name": "packaging-notarization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/skills/packaging-notarization/SKILL.md"
+      },
+      {
+        "name": "signing-entitlements",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/skills/signing-entitlements/SKILL.md"
+      },
+      {
+        "name": "swiftpm-macos",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/skills/swiftpm-macos/SKILL.md"
+      },
+      {
+        "name": "swiftui-patterns",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/skills/swiftui-patterns/SKILL.md"
+      },
+      {
+        "name": "telemetry",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/skills/telemetry/SKILL.md"
+      },
+      {
+        "name": "test-triage",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/skills/test-triage/SKILL.md"
+      },
+      {
+        "name": "view-refactor",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/skills/view-refactor/SKILL.md"
+      },
+      {
+        "name": "window-management",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/skills/window-management/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "build-web-apps",
+    "name": "Build Web Apps",
+    "category": "Developer Tools",
+    "description": "Build frontend-focused web apps with generated assets, browser testing, payments, and databases",
+    "icon": "./plugin-icons/build-web-apps.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-apps",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "frontend-app-builder",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md"
+      },
+      {
+        "name": "frontend-testing-debugging",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-apps/skills/frontend-testing-debugging/SKILL.md"
+      },
+      {
+        "name": "react-best-practices",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-apps/skills/react-best-practices/SKILL.md"
+      },
+      {
+        "name": "shadcn-best-practices",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-apps/skills/shadcn-best-practices/SKILL.md"
+      },
+      {
+        "name": "stripe-best-practices",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-apps/skills/stripe-best-practices/SKILL.md"
+      },
+      {
+        "name": "supabase-best-practices",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-apps/skills/supabase-best-practices/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "build-web-data-visualization",
+    "name": "Build Web Data Visualization",
+    "category": "Developer Tools",
+    "description": "Design, build, test, and export web data visualizations",
+    "icon": "./plugin-icons/build-web-data-visualization.svg",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "accessibility-and-inclusive-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/accessibility-and-inclusive-visualization/SKILL.md"
+      },
+      {
+        "name": "canvas2d-data-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/canvas2d-data-visualization/SKILL.md"
+      },
+      {
+        "name": "d3-data-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/d3-data-visualization/SKILL.md"
+      },
+      {
+        "name": "dashboards-and-real-time-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/dashboards-and-real-time-visualization/SKILL.md"
+      },
+      {
+        "name": "data-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/data-visualization/SKILL.md"
+      },
+      {
+        "name": "gantt-chart-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/gantt-chart-visualization/SKILL.md"
+      },
+      {
+        "name": "geospatial-and-cartographic-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/geospatial-and-cartographic-visualization/SKILL.md"
+      },
+      {
+        "name": "grammar-of-graphics-and-declarative-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/grammar-of-graphics-and-declarative-visualization/SKILL.md"
+      },
+      {
+        "name": "node-link-and-diagram-layout",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/node-link-and-diagram-layout/SKILL.md"
+      },
+      {
+        "name": "react-and-nextjs-data-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/react-and-nextjs-data-visualization/SKILL.md"
+      },
+      {
+        "name": "reports-pdfs-and-slide-automation",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/reports-pdfs-and-slide-automation/SKILL.md"
+      },
+      {
+        "name": "scrollytelling-and-parallax-data-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/scrollytelling-and-parallax-data-visualization/SKILL.md"
+      },
+      {
+        "name": "statistical-and-uncertainty-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/statistical-and-uncertainty-visualization/SKILL.md"
+      },
+      {
+        "name": "testing-data-visualizations",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/testing-data-visualizations/SKILL.md"
+      },
+      {
+        "name": "threejs-data-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/threejs-data-visualization/SKILL.md"
+      },
+      {
+        "name": "typescript-data-visualization-engineering",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/typescript-data-visualization-engineering/SKILL.md"
+      },
+      {
+        "name": "uml-and-software-architecture-visualization",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/uml-and-software-architecture-visualization/SKILL.md"
+      },
+      {
+        "name": "visualization-strategy-and-critique",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "Creativity",
+    "description": "Create, review, edit designs",
+    "icon": "./plugin-icons/canva.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "canva-brand-check",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva/skills/canva-brand-check/SKILL.md"
+      },
+      {
+        "name": "canva-branded-presentation",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva/skills/canva-branded-presentation/SKILL.md"
+      },
+      {
+        "name": "canva-bulk-create",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva/skills/canva-bulk-create/SKILL.md"
+      },
+      {
+        "name": "canva-design-feedback",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva/skills/canva-design-feedback/SKILL.md"
+      },
+      {
+        "name": "canva-edit-design",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva/skills/canva-edit-design/SKILL.md"
+      },
+      {
+        "name": "canva-implement-feedback",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva/skills/canva-implement-feedback/SKILL.md"
+      },
+      {
+        "name": "canva-resize-for-social-media",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva/skills/canva-resize-for-social-media/SKILL.md"
+      },
+      {
+        "name": "canva-translate-design",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva/skills/canva-translate-design/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "canva",
+        "transport": "http",
+        "url": "https://mcp.canva.com/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "chatcut",
+    "name": "ChatCut",
+    "category": "Creativity",
+    "description": "Install and connect ChatCut",
+    "icon": "./plugin-icons/chatcut.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/chatcut",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "connect-chatcut-desktop",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/chatcut/skills/connect-chatcut-desktop/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "chrome",
+    "name": "Chrome",
+    "description": "Control Chrome with ChatGPT",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-bundled",
+    "icon": "./plugin-icons/chrome.png",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "circleci",
+    "name": "CircleCI",
+    "category": "Developer Tools",
+    "description": "Build, test, and deploy any application",
+    "icon": "./plugin-icons/circleci.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/circleci",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "builds",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/circleci/skills/builds/SKILL.md"
+      },
+      {
+        "name": "chunk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/circleci/skills/chunk/SKILL.md"
+      },
+      {
+        "name": "cli",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/circleci/skills/cli/SKILL.md"
+      },
+      {
+        "name": "config",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/circleci/skills/config/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "clickup",
+    "name": "ClickUp",
+    "category": "Productivity",
+    "description": "Turn Codex into your ClickUp command center.",
+    "icon": "./plugin-icons/clickup.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/clickup",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "clickup",
+        "transport": "http",
+        "url": "https://mcp.clickup.com/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "category": "Developer Tools",
+    "description": "Cloudflare platform guidance with official MCP",
+    "icon": "./plugin-icons/cloudflare.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "agents-sdk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare/skills/agents-sdk/SKILL.md"
+      },
+      {
+        "name": "building-ai-agent-on-cloudflare",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare/skills/building-ai-agent-on-cloudflare/SKILL.md"
+      },
+      {
+        "name": "building-mcp-server-on-cloudflare",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare/skills/building-mcp-server-on-cloudflare/SKILL.md"
+      },
+      {
+        "name": "cloudflare",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare/skills/cloudflare/SKILL.md"
+      },
+      {
+        "name": "durable-objects",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare/skills/durable-objects/SKILL.md"
+      },
+      {
+        "name": "sandbox-sdk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare/skills/sandbox-sdk/SKILL.md"
+      },
+      {
+        "name": "web-perf",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare/skills/web-perf/SKILL.md"
+      },
+      {
+        "name": "workers-best-practices",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare/skills/workers-best-practices/SKILL.md"
+      },
+      {
+        "name": "wrangler",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare/skills/wrangler/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "cloudflare-api",
+        "transport": "http",
+        "url": "https://mcp.cloudflare.com/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "coderabbit",
+    "name": "CodeRabbit",
+    "category": "Developer Tools",
+    "description": "Run AI-powered code review for your current changes",
+    "icon": "./plugin-icons/coderabbit.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/coderabbit",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "coderabbit-review",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/coderabbit/skills/coderabbit-review/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "codex-security",
+    "name": "Codex Security",
+    "category": "Security",
+    "description": "Security scanning for your codebase",
+    "icon": "./plugin-icons/codex-security.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/codex-security",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "computer-use",
+    "name": "Computer Use",
+    "description": "Control Windows apps",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-bundled",
+    "icon": "./plugin-icons/computer-use.png",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "consensus",
+    "name": "Consensus",
+    "category": "Education & Research",
+    "description": "Explore scientific research",
+    "icon": "./plugin-icons/consensus.svg",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/consensus",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "consensus",
+        "transport": "http",
+        "url": "https://mcp.consensus.app/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "creative-production",
+    "name": "Creative Production",
+    "category": "Creativity",
+    "description": "Create marketing visuals from a brief or product image.",
+    "icon": "./plugin-icons/creative-production.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/creative-production",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "intake",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/creative-production/skills/intake/SKILL.md"
+      },
+      {
+        "name": "produce",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/creative-production/skills/produce/SKILL.md"
+      }
+    ],
+    "servers": []
+  },
+  {
+    "id": "crowdstrike-falcon-foundry",
+    "name": "CrowdStrike Falcon Foundry",
+    "category": "Developer Tools",
+    "description": "Build Falcon Foundry apps",
+    "icon": "./plugin-icons/crowdstrike-falcon-foundry.png",
+    "source": "https://github.com/CrowdStrike/foundry-skills/tree/b6cdb942d4affaa5b5848b6f906545cf9de0c5af",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "crowdstrike-falcon-fusion",
+    "name": "CrowdStrike Falcon Fusion",
+    "category": "Developer Tools",
+    "description": "Build Falcon Fusion workflows",
+    "icon": "./plugin-icons/crowdstrike-falcon-fusion.png",
+    "source": "https://github.com/CrowdStrike/fusion-skills/tree/3fc41d88ecf1f2a9c7231ed092bee0cef42c4e1b",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "data-analytics",
+    "name": "Data Analytics",
+    "category": "Data & Analytics",
+    "description": "Answer product and business questions with data",
+    "icon": "./plugin-icons/data-analytics.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "analyze-data-quality",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/analyze-data-quality/SKILL.md"
+      },
+      {
+        "name": "build-dashboard",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/build-dashboard/SKILL.md"
+      },
+      {
+        "name": "build-report",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/build-report/SKILL.md"
+      },
+      {
+        "name": "create-data-context",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/create-data-context/SKILL.md"
+      },
+      {
+        "name": "design-kpis",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/design-kpis/SKILL.md"
+      },
+      {
+        "name": "gather-business-context",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/gather-business-context/SKILL.md"
+      },
+      {
+        "name": "index",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/index/SKILL.md"
+      },
+      {
+        "name": "jupyter-notebooks",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/jupyter-notebooks/SKILL.md"
+      },
+      {
+        "name": "kpi-reporting",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/kpi-reporting/SKILL.md"
+      },
+      {
+        "name": "market-sizing",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/market-sizing/SKILL.md"
+      },
+      {
+        "name": "metric-diagnostics",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/metric-diagnostics/SKILL.md"
+      },
+      {
+        "name": "product-business-analysis",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/product-business-analysis/SKILL.md"
+      },
+      {
+        "name": "publish-artifact-to-sites",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/publish-artifact-to-sites/SKILL.md"
+      },
+      {
+        "name": "validate-data",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/validate-data/SKILL.md"
+      },
+      {
+        "name": "visualize-data",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/skills/visualize-data/SKILL.md"
+      }
+    ],
+    "servers": []
+  },
+  {
+    "id": "datadog",
+    "name": "Datadog (Preview)",
+    "category": "Developer Tools",
+    "description": "Search and act on your data",
+    "icon": "./plugin-icons/datadog.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/datadog",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "datadog",
+        "transport": "http",
+        "url": "https://mcp.datadoghq.com/v1/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "documents",
+    "name": "Documents",
+    "description": "Create and edit documents",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-primary-runtime",
+    "icon": "./plugin-icons/documents.png",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "category": "Productivity",
+    "description": "Access, save and share files",
+    "icon": "./plugin-icons/dropbox.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/dropbox",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "clean-up-dropbox-content",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/dropbox/skills/clean-up-dropbox-content/SKILL.md"
+      },
+      {
+        "name": "collect-files-with-request",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/dropbox/skills/collect-files-with-request/SKILL.md"
+      },
+      {
+        "name": "find-dropbox-content",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/dropbox/skills/find-dropbox-content/SKILL.md"
+      },
+      {
+        "name": "inspect-dropbox-file",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/dropbox/skills/inspect-dropbox-file/SKILL.md"
+      },
+      {
+        "name": "organize-dropbox-folder",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/dropbox/skills/organize-dropbox-folder/SKILL.md"
+      },
+      {
+        "name": "share-dropbox-content",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/dropbox/skills/share-dropbox-content/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "dropbox",
+        "transport": "http",
+        "url": "https://mcp.dropbox.com/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "expo",
+    "name": "Expo",
+    "category": "Developer Tools",
+    "description": "Build, deploy, upgrade, and debug Expo and React Native apps",
+    "icon": "./plugin-icons/expo.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "building-native-ui",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/building-native-ui/SKILL.md"
+      },
+      {
+        "name": "codex-expo-run-actions",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/codex-expo-run-actions/SKILL.md"
+      },
+      {
+        "name": "expo-api-routes",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/expo-api-routes/SKILL.md"
+      },
+      {
+        "name": "expo-cicd-workflows",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/expo-cicd-workflows/SKILL.md"
+      },
+      {
+        "name": "expo-deployment",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/expo-deployment/SKILL.md"
+      },
+      {
+        "name": "expo-dev-client",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/expo-dev-client/SKILL.md"
+      },
+      {
+        "name": "expo-module",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/expo-module/SKILL.md"
+      },
+      {
+        "name": "expo-tailwind-setup",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/expo-tailwind-setup/SKILL.md"
+      },
+      {
+        "name": "expo-ui-jetpack-compose",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/expo-ui-jetpack-compose/SKILL.md"
+      },
+      {
+        "name": "expo-ui-swift-ui",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/expo-ui-swift-ui/SKILL.md"
+      },
+      {
+        "name": "native-data-fetching",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/native-data-fetching/SKILL.md"
+      },
+      {
+        "name": "upgrading-expo",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/upgrading-expo/SKILL.md"
+      },
+      {
+        "name": "use-dom",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/skills/use-dom/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "Creativity",
+    "description": "Figma design-to-code workflows",
+    "icon": "./plugin-icons/figma.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "figma-code-connect",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-code-connect/SKILL.md"
+      },
+      {
+        "name": "figma-create-new-file",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-create-new-file/SKILL.md"
+      },
+      {
+        "name": "figma-design-to-code",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-design-to-code/SKILL.md"
+      },
+      {
+        "name": "figma-generate-design",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-generate-design/SKILL.md"
+      },
+      {
+        "name": "figma-generate-diagram",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-generate-diagram/SKILL.md"
+      },
+      {
+        "name": "figma-generate-library",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-generate-library/SKILL.md"
+      },
+      {
+        "name": "figma-implement-motion",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-implement-motion/SKILL.md"
+      },
+      {
+        "name": "figma-swiftui",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-swiftui/SKILL.md"
+      },
+      {
+        "name": "figma-use-figjam",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-use-figjam/SKILL.md"
+      },
+      {
+        "name": "figma-use-motion",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-use-motion/SKILL.md"
+      },
+      {
+        "name": "figma-use-slides",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-use-slides/SKILL.md"
+      },
+      {
+        "name": "figma-use",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-use/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "figma",
+        "transport": "http",
+        "url": "https://mcp.figma.com/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "game-studio",
+    "name": "Game Studio",
+    "category": "Developer Tools",
+    "description": "Design, prototype, and ship browser games",
+    "icon": "./plugin-icons/game-studio.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "game-playtest",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/skills/game-playtest/SKILL.md"
+      },
+      {
+        "name": "game-studio",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/skills/game-studio/SKILL.md"
+      },
+      {
+        "name": "game-ui-frontend",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/skills/game-ui-frontend/SKILL.md"
+      },
+      {
+        "name": "phaser-2d-game",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/skills/phaser-2d-game/SKILL.md"
+      },
+      {
+        "name": "react-three-fiber-game",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/skills/react-three-fiber-game/SKILL.md"
+      },
+      {
+        "name": "sprite-pipeline",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/skills/sprite-pipeline/SKILL.md"
+      },
+      {
+        "name": "three-webgl-game",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/skills/three-webgl-game/SKILL.md"
+      },
+      {
+        "name": "web-3d-asset-pipeline",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/skills/web-3d-asset-pipeline/SKILL.md"
+      },
+      {
+        "name": "web-game-foundations",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/skills/web-game-foundations/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "category": "Developer Tools",
+    "description": "Triage PRs, issues, CI, and publish flows",
+    "icon": "./plugin-icons/github.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/github",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "github",
+        "transport": "http",
+        "url": "https://api.githubcopilot.com/mcp/"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail",
+    "category": "Communication",
+    "description": "Read and manage Gmail",
+    "icon": "./plugin-icons/gmail.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/gmail",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "gmail",
+        "transport": "http",
+        "url": "https://gmailmcp.googleapis.com/mcp/v1"
+      }
+    ]
+  },
+  {
+    "id": "google-calendar",
+    "name": "Google Calendar",
+    "category": "Productivity",
+    "description": "Manage Google Calendar events",
+    "icon": "./plugin-icons/google-calendar.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/google-calendar",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "google-calendar",
+        "transport": "http",
+        "url": "https://calendarmcp.googleapis.com/mcp/v1"
+      }
+    ]
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive",
+    "category": "Productivity",
+    "description": "Drive, Docs, Sheets or Slides",
+    "icon": "./plugin-icons/google-drive.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/google-drive",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "google-docs",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/google-drive/skills/google-docs/SKILL.md"
+      },
+      {
+        "name": "google-drive-comments",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/google-drive/skills/google-drive-comments/SKILL.md"
+      },
+      {
+        "name": "google-drive",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/google-drive/skills/google-drive/SKILL.md"
+      },
+      {
+        "name": "google-sheets",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/google-drive/skills/google-sheets/SKILL.md"
+      },
+      {
+        "name": "google-slides",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/google-drive/skills/google-slides/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "google-drive",
+        "transport": "http",
+        "url": "https://drivemcp.googleapis.com/mcp/v1"
+      }
+    ]
+  },
+  {
+    "id": "meet",
+    "name": "Google Meet",
+    "category": "Productivity",
+    "description": "Look up conference records and meeting times.",
+    "source": "https://developers.google.com/workspace/meet/api/guides/overview",
+    "icon": "./plugin-icons/meet.png",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "granola",
+    "name": "Granola",
+    "category": "Productivity",
+    "description": "Add your meeting context",
+    "icon": "./plugin-icons/granola.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/granola",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "granola",
+        "transport": "http",
+        "url": "https://mcp.granola.ai/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "higgsfield",
+    "name": "Higgsfield",
+    "category": "Creativity",
+    "description": "Every image and video model",
+    "icon": "./plugin-icons/higgsfield.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/higgsfield",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "faceless-channel",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/higgsfield/skills/faceless-channel/SKILL.md"
+      },
+      {
+        "name": "narrator",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/higgsfield/skills/narrator/SKILL.md"
+      },
+      {
+        "name": "subtitles",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/higgsfield/skills/subtitles/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "higgsfield",
+        "transport": "http",
+        "url": "https://mcp.higgsfield.ai/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "hyperframes",
+    "name": "HyperFrames by HeyGen",
+    "category": "Creativity",
+    "description": "Write HTML, render video",
+    "icon": "./plugin-icons/hyperframes.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/hyperframes",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "gsap",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/hyperframes/skills/gsap/SKILL.md"
+      },
+      {
+        "name": "hyperframes-cli",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/hyperframes/skills/hyperframes-cli/SKILL.md"
+      },
+      {
+        "name": "hyperframes-registry",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/hyperframes/skills/hyperframes-registry/SKILL.md"
+      },
+      {
+        "name": "hyperframes",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/hyperframes/skills/hyperframes/SKILL.md"
+      },
+      {
+        "name": "website-to-hyperframes",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/hyperframes/skills/website-to-hyperframes/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "latex",
+    "name": "LaTeX",
+    "description": "Compile LaTeX with TeX tools",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-bundled",
+    "icon": "./plugin-icons/latex.png",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "life-science-research",
+    "name": "Life Science Research",
+    "category": "Education & Research",
+    "description": "General life-sciences research with routing, evidence synthesis, and optional parallel subagent analysis",
+    "icon": "./plugin-icons/life-science-research.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "ngs-analysis",
+    "name": "Life Sciences NGS Analysis",
+    "category": "Education & Research",
+    "description": "Guided NGS routing and local execution for sequencing analysis",
+    "icon": "./plugin-icons/ngs-analysis.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/ngs-analysis",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "category": "Productivity",
+    "description": "Plan and build products",
+    "icon": "./plugin-icons/linear.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/linear",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "linear",
+        "transport": "http",
+        "url": "https://mcp.linear.app/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "lovable",
+    "name": "Lovable",
+    "category": "Developer Tools",
+    "description": "Build apps and websites",
+    "icon": "./plugin-icons/lovable.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/lovable",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "lovable",
+        "transport": "http",
+        "url": "https://mcp.lovable.dev/mcp"
+      }
+    ]
+  },
+  {
+    "id": "magicpath",
+    "name": "MagicPath",
+    "category": "Developer Tools",
+    "description": "Find, install, and author MagicPath UI components from Codex",
+    "icon": "./plugin-icons/magicpath.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/magicpath",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "magicpath",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/magicpath/skills/magicpath/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "mixpanel-headless",
+    "name": "Mixpanel Headless",
+    "category": "Data & Analytics",
+    "description": "Analyze Mixpanel data with Python",
+    "icon": "./plugin-icons/mixpanel-headless.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/mixpanel-headless",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "dashboard-expert",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/mixpanel-headless/skills/dashboard-expert/SKILL.md"
+      },
+      {
+        "name": "mixpanel-auth",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/mixpanel-headless/skills/mixpanel-auth/SKILL.md"
+      },
+      {
+        "name": "mixpanelyst",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/mixpanel-headless/skills/mixpanelyst/SKILL.md"
+      },
+      {
+        "name": "setup",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/mixpanel-headless/skills/setup/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "monday-com",
+    "name": "monday.com",
+    "category": "Productivity",
+    "description": "Manage projects, tasks & CRM",
+    "icon": "./plugin-icons/monday-com.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/monday-com",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "monday-com",
+        "transport": "http",
+        "url": "https://mcp.monday.com/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "Productivity",
+    "description": "Notion workflows for specs, research, meetings, and knowledge capture",
+    "icon": "./plugin-icons/notion.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/notion",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "notion-knowledge-capture",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/notion/skills/notion-knowledge-capture/SKILL.md"
+      },
+      {
+        "name": "notion-meeting-intelligence",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/notion/skills/notion-meeting-intelligence/SKILL.md"
+      },
+      {
+        "name": "notion-research-documentation",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/notion/skills/notion-research-documentation/SKILL.md"
+      },
+      {
+        "name": "notion-spec-to-implementation",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/notion/skills/notion-spec-to-implementation/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "notion",
+        "transport": "http",
+        "url": "https://mcp.notion.com/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "category": "Developer Tools",
+    "description": "Guided help for NVIDIA AI, GPU, robotics, simulation, and 3D workflows.",
+    "icon": "./plugin-icons/nvidia.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "aiq-deploy",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/aiq-deploy/SKILL.md"
+      },
+      {
+        "name": "aiq-research",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/aiq-research/SKILL.md"
+      },
+      {
+        "name": "cuopt-user-rules",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/cuopt-user-rules/SKILL.md"
+      },
+      {
+        "name": "dynamo-interconnect-check",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/dynamo-interconnect-check/SKILL.md"
+      },
+      {
+        "name": "dynamo-router-starter",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/dynamo-router-starter/SKILL.md"
+      },
+      {
+        "name": "nemoclaw-user-get-started",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/nemoclaw-user-get-started/SKILL.md"
+      },
+      {
+        "name": "nvidia-skill-finder",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/nvidia-skill-finder/SKILL.md"
+      },
+      {
+        "name": "omniverse-cad-to-simready",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/omniverse-cad-to-simready/SKILL.md"
+      },
+      {
+        "name": "omniverse-realtime-viewer",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/omniverse-realtime-viewer/SKILL.md"
+      },
+      {
+        "name": "omniverse-usd-performance-tuning",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/omniverse-usd-performance-tuning/SKILL.md"
+      },
+      {
+        "name": "physical-ai-infrastructure-setup-and-resilient-scaling",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/physical-ai-infrastructure-setup-and-resilient-scaling/SKILL.md"
+      },
+      {
+        "name": "physical-ai-neural-reconstruction",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/skills/physical-ai-neural-reconstruction/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "openai-ads-conversions",
+    "name": "OpenAI Ads Conversions",
+    "category": "Developer Tools",
+    "description": "Set up OpenAI Ads Pixel and CAPI tracking",
+    "icon": "./plugin-icons/openai-ads-conversions.svg",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-ads-conversions",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "openai-ads-conversions-setup",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-ads-conversions/skills/openai-ads-conversions-setup/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "openai-developers",
+    "name": "OpenAI Developers",
+    "category": "Developer Tools",
+    "description": "Develop AI apps, agents, and ChatGPT Apps with OpenAI best practices",
+    "icon": "./plugin-icons/openai-developers.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-developers",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "agents-sdk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-developers/skills/agents-sdk/SKILL.md"
+      },
+      {
+        "name": "build-chatgpt-app",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-developers/skills/build-chatgpt-app/SKILL.md"
+      },
+      {
+        "name": "chatgpt-app-submission",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-developers/skills/chatgpt-app-submission/SKILL.md"
+      },
+      {
+        "name": "openai-api-troubleshooting",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-developers/skills/openai-api-troubleshooting/SKILL.md"
+      },
+      {
+        "name": "openai-platform-api-key",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-developers/skills/openai-platform-api-key/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "outlook-calendar",
+    "name": "Outlook Calendar",
+    "category": "Productivity",
+    "description": "Manage Outlook schedules",
+    "icon": "./plugin-icons/outlook-calendar.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/outlook-calendar",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "outlook-email",
+    "name": "Outlook Email",
+    "category": "Communication",
+    "description": "Triage Outlook inboxes",
+    "icon": "./plugin-icons/outlook-email.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/outlook-email",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "pdf",
+    "name": "PDF",
+    "description": "Read, create, and verify PDFs",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-primary-runtime",
+    "icon": "./plugin-icons/pdf.png",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "work-pets",
+    "name": "Pets",
+    "description": "Create and manage animated ChatGPT pets, not real-world or other-app pets.",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-curated-remote",
+    "icon": "./plugin-icons/work-pets.svg",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "plugin-eval",
+    "name": "Plugin Eval",
+    "category": "Developer Tools",
+    "description": "Start from chat, then evaluate or benchmark locally",
+    "icon": "./plugin-icons/plugin-eval.svg",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/plugin-eval",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "evaluate-plugin",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/plugin-eval/skills/evaluate-plugin/SKILL.md"
+      },
+      {
+        "name": "evaluate-skill",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/plugin-eval/skills/evaluate-skill/SKILL.md"
+      },
+      {
+        "name": "improve-skill",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/plugin-eval/skills/improve-skill/SKILL.md"
+      },
+      {
+        "name": "metric-pack-designer",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/plugin-eval/skills/metric-pack-designer/SKILL.md"
+      },
+      {
+        "name": "plugin-eval",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/plugin-eval/skills/plugin-eval/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "plugin-management",
+    "name": "Plugin Management",
+    "description": "Discover and manage plugins",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-curated-remote",
+    "icon": "./plugin-icons/plugin-management.svg",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "posthog",
+    "name": "PostHog",
+    "category": "Data & Analytics",
+    "description": "Analyze your product data",
+    "icon": "./plugin-icons/posthog.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/posthog",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "posthog",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/posthog/skills/posthog/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "posthog",
+        "transport": "http",
+        "url": "https://mcp.posthog.com/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "presentations",
+    "name": "Presentations",
+    "description": "Create and edit presentations",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-primary-runtime",
+    "icon": "./plugin-icons/presentations.png",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "product-design",
+    "name": "Product Design",
+    "category": "Creativity",
+    "description": "Explore and prototype ideas",
+    "icon": "./plugin-icons/product-design.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "audit",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design/skills/audit/SKILL.md"
+      },
+      {
+        "name": "design-qa",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design/skills/design-qa/SKILL.md"
+      },
+      {
+        "name": "get-context",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design/skills/get-context/SKILL.md"
+      },
+      {
+        "name": "ideate",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design/skills/ideate/SKILL.md"
+      },
+      {
+        "name": "image-to-code",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design/skills/image-to-code/SKILL.md"
+      },
+      {
+        "name": "index",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design/skills/index/SKILL.md"
+      },
+      {
+        "name": "research",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design/skills/research/SKILL.md"
+      },
+      {
+        "name": "share",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design/skills/share/SKILL.md"
+      },
+      {
+        "name": "url-to-code",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design/skills/url-to-code/SKILL.md"
+      },
+      {
+        "name": "user-context",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design/skills/user-context/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "public-equity-investing",
+    "name": "Public Equity Investing",
+    "category": "Finance",
+    "description": "Public equity PM research, long/short, earnings, ETF/index diligence, and memos",
+    "icon": "./plugin-icons/public-equity-investing.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "catalyst-calendar",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/catalyst-calendar/SKILL.md"
+      },
+      {
+        "name": "company-tearsheet",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/company-tearsheet/SKILL.md"
+      },
+      {
+        "name": "comps-valuation",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/comps-valuation/SKILL.md"
+      },
+      {
+        "name": "dcf-model-builder",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/dcf-model-builder/SKILL.md"
+      },
+      {
+        "name": "deck-report-qc",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/deck-report-qc/SKILL.md"
+      },
+      {
+        "name": "earnings-deep-dive",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/earnings-deep-dive/SKILL.md"
+      },
+      {
+        "name": "earnings-preview",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/earnings-preview/SKILL.md"
+      },
+      {
+        "name": "economic-impact-report",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/economic-impact-report/SKILL.md"
+      },
+      {
+        "name": "equity-model-update",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/equity-model-update/SKILL.md"
+      },
+      {
+        "name": "event-driven-analyzer",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/event-driven-analyzer/SKILL.md"
+      },
+      {
+        "name": "financials-normalizer",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/financials-normalizer/SKILL.md"
+      },
+      {
+        "name": "idea-generation",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/idea-generation/SKILL.md"
+      },
+      {
+        "name": "initiating-coverage",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/initiating-coverage/SKILL.md"
+      },
+      {
+        "name": "long-short-pitch",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/long-short-pitch/SKILL.md"
+      },
+      {
+        "name": "meeting-prep",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/meeting-prep/SKILL.md"
+      },
+      {
+        "name": "memo-builder",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/memo-builder/SKILL.md"
+      },
+      {
+        "name": "model-audit-tieout",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/model-audit-tieout/SKILL.md"
+      },
+      {
+        "name": "portfolio-risk-management",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/portfolio-risk-management/SKILL.md"
+      },
+      {
+        "name": "public-equity-investing",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/public-equity-investing/SKILL.md"
+      },
+      {
+        "name": "scenario-sensitivity-generator",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/scenario-sensitivity-generator/SKILL.md"
+      },
+      {
+        "name": "thesis-tracker",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/thesis-tracker/SKILL.md"
+      },
+      {
+        "name": "three-statement-model-builder",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/three-statement-model-builder/SKILL.md"
+      },
+      {
+        "name": "user-context",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/skills/user-context/SKILL.md"
+      }
+    ],
+    "servers": []
+  },
+  {
+    "id": "qodo",
+    "name": "Qodo",
+    "category": "Developer Tools",
+    "description": "Code intelligence and review",
+    "icon": "./plugin-icons/qodo.png",
+    "source": "https://github.com/qodo-ai/qodo-skills/tree/f3b3e0906d3bfd3834cc73853a106eae6ac3a651/codex-packages/qodo",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "qodo-codebase-wisdom",
+        "url": "https://raw.githubusercontent.com/qodo-ai/qodo-skills/f3b3e0906d3bfd3834cc73853a106eae6ac3a651/codex-packages/qodo/skills/qodo-codebase-wisdom/SKILL.md"
+      },
+      {
+        "name": "qodo-review-notes",
+        "url": "https://raw.githubusercontent.com/qodo-ai/qodo-skills/f3b3e0906d3bfd3834cc73853a106eae6ac3a651/codex-packages/qodo/skills/qodo-review-notes/SKILL.md"
+      },
+      {
+        "name": "qodo-review-resolver",
+        "url": "https://raw.githubusercontent.com/qodo-ai/qodo-skills/f3b3e0906d3bfd3834cc73853a106eae6ac3a651/codex-packages/qodo/skills/qodo-review-resolver/SKILL.md"
+      },
+      {
+        "name": "qodo-review",
+        "url": "https://raw.githubusercontent.com/qodo-ai/qodo-skills/f3b3e0906d3bfd3834cc73853a106eae6ac3a651/codex-packages/qodo/skills/qodo-review/SKILL.md"
+      },
+      {
+        "name": "qodo-setup",
+        "url": "https://raw.githubusercontent.com/qodo-ai/qodo-skills/f3b3e0906d3bfd3834cc73853a106eae6ac3a651/codex-packages/qodo/skills/qodo-setup/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "remotion",
+    "name": "Remotion",
+    "category": "Creativity",
+    "description": "Make videos agentically",
+    "icon": "./plugin-icons/remotion.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "remotion-best-practices",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-best-practices/SKILL.md"
+      },
+      {
+        "name": "remotion-captions",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-captions/SKILL.md"
+      },
+      {
+        "name": "remotion-create",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-create/SKILL.md"
+      },
+      {
+        "name": "remotion-docs",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-docs/SKILL.md"
+      },
+      {
+        "name": "remotion-interactivity",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-interactivity/SKILL.md"
+      },
+      {
+        "name": "remotion-maps",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-maps/SKILL.md"
+      },
+      {
+        "name": "remotion-markup",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-markup/SKILL.md"
+      },
+      {
+        "name": "remotion-multimedia",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-multimedia/SKILL.md"
+      },
+      {
+        "name": "remotion-render",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-render/SKILL.md"
+      },
+      {
+        "name": "remotion-saas",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-saas/SKILL.md"
+      },
+      {
+        "name": "remotion-studio",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-studio/SKILL.md"
+      },
+      {
+        "name": "remotion-upgrade",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/skills/remotion-upgrade/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry",
+    "category": "Developer Tools",
+    "description": "Inspect recent Sentry issues and events",
+    "icon": "./plugin-icons/sentry.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/sentry",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "sentry",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/sentry/skills/sentry/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "sentry",
+        "transport": "http",
+        "url": "https://mcp.sentry.dev/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "sharepoint",
+    "name": "SharePoint",
+    "category": "Productivity",
+    "description": "Summarize SharePoint content",
+    "icon": "./plugin-icons/sharepoint.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/sharepoint",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify",
+    "category": "Business & Operations",
+    "description": "Build and manage your store",
+    "icon": "./plugin-icons/shopify.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "shopify-admin",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-admin/SKILL.md"
+      },
+      {
+        "name": "shopify-app-store-review",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-app-store-review/SKILL.md"
+      },
+      {
+        "name": "shopify-custom-data",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-custom-data/SKILL.md"
+      },
+      {
+        "name": "shopify-customer",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-customer/SKILL.md"
+      },
+      {
+        "name": "shopify-dev",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-dev/SKILL.md"
+      },
+      {
+        "name": "shopify-functions",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-functions/SKILL.md"
+      },
+      {
+        "name": "shopify-hydrogen",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-hydrogen/SKILL.md"
+      },
+      {
+        "name": "shopify-liquid",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-liquid/SKILL.md"
+      },
+      {
+        "name": "shopify-onboarding-dev",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-onboarding-dev/SKILL.md"
+      },
+      {
+        "name": "shopify-onboarding-merchant",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-onboarding-merchant/SKILL.md"
+      },
+      {
+        "name": "shopify-partner",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-partner/SKILL.md"
+      },
+      {
+        "name": "shopify-payments-apps",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-payments-apps/SKILL.md"
+      },
+      {
+        "name": "shopify-polaris-admin-extensions",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-polaris-admin-extensions/SKILL.md"
+      },
+      {
+        "name": "shopify-polaris-app-home",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-polaris-app-home/SKILL.md"
+      },
+      {
+        "name": "shopify-polaris-checkout-extensions",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-polaris-checkout-extensions/SKILL.md"
+      },
+      {
+        "name": "shopify-polaris-customer-account-extensions",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-polaris-customer-account-extensions/SKILL.md"
+      },
+      {
+        "name": "shopify-pos-ui",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-pos-ui/SKILL.md"
+      },
+      {
+        "name": "shopify-storefront-graphql",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-storefront-graphql/SKILL.md"
+      },
+      {
+        "name": "shopify-use-shopify-cli",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/shopify-use-shopify-cli/SKILL.md"
+      },
+      {
+        "name": "ucp",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/skills/ucp/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "shopify",
+        "transport": "http",
+        "url": "https://setup.shopify.com/mcp"
+      }
+    ]
+  },
+  {
+    "id": "slack",
+    "name": "Slack",
+    "category": "Communication",
+    "description": "Read and manage Slack",
+    "icon": "./plugin-icons/slack.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/slack",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": [
+      {
+        "name": "slack",
+        "transport": "http",
+        "url": "https://mcp.slack.com/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "spreadsheets",
+    "name": "Spreadsheets",
+    "description": "Create and edit spreadsheets",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-primary-runtime",
+    "icon": "./plugin-icons/spreadsheets.png",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "category": "Finance",
+    "description": "Accept payments. Grow revenue.",
+    "icon": "./plugin-icons/stripe.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/stripe",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "connect-recommend",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/stripe/skills/connect-recommend/SKILL.md"
+      },
+      {
+        "name": "stripe-apps",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/stripe/skills/stripe-apps/SKILL.md"
+      },
+      {
+        "name": "stripe-best-practices",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/stripe/skills/stripe-best-practices/SKILL.md"
+      },
+      {
+        "name": "stripe-directory",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/stripe/skills/stripe-directory/SKILL.md"
+      },
+      {
+        "name": "stripe-docs",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/stripe/skills/stripe-docs/SKILL.md"
+      },
+      {
+        "name": "stripe-projects",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/stripe/skills/stripe-projects/SKILL.md"
+      },
+      {
+        "name": "upgrade-stripe",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/stripe/skills/upgrade-stripe/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "stripe",
+        "transport": "http",
+        "url": "https://mcp.stripe.com"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "category": "Developer Tools",
+    "description": "Manage and query databases",
+    "icon": "./plugin-icons/supabase.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/supabase",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "supabase-postgres-best-practices",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/supabase/skills/supabase-postgres-best-practices/SKILL.md"
+      },
+      {
+        "name": "supabase",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/supabase/skills/supabase/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "supabase",
+        "transport": "http",
+        "url": "https://mcp.supabase.com/mcp"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "superpowers",
+    "name": "Superpowers",
+    "category": "Developer Tools",
+    "description": "Plan, develop, and debug code",
+    "icon": "./plugin-icons/superpowers.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "brainstorming",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/brainstorming/SKILL.md"
+      },
+      {
+        "name": "dispatching-parallel-agents",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/dispatching-parallel-agents/SKILL.md"
+      },
+      {
+        "name": "executing-plans",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/executing-plans/SKILL.md"
+      },
+      {
+        "name": "finishing-a-development-branch",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/finishing-a-development-branch/SKILL.md"
+      },
+      {
+        "name": "receiving-code-review",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/receiving-code-review/SKILL.md"
+      },
+      {
+        "name": "requesting-code-review",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/requesting-code-review/SKILL.md"
+      },
+      {
+        "name": "subagent-driven-development",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/subagent-driven-development/SKILL.md"
+      },
+      {
+        "name": "systematic-debugging",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/systematic-debugging/SKILL.md"
+      },
+      {
+        "name": "test-driven-development",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/test-driven-development/SKILL.md"
+      },
+      {
+        "name": "using-git-worktrees",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/using-git-worktrees/SKILL.md"
+      },
+      {
+        "name": "using-superpowers",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/using-superpowers/SKILL.md"
+      },
+      {
+        "name": "verification-before-completion",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/verification-before-completion/SKILL.md"
+      },
+      {
+        "name": "writing-plans",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/writing-plans/SKILL.md"
+      },
+      {
+        "name": "writing-skills",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/skills/writing-skills/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "teams",
+    "name": "Teams",
+    "category": "Communication",
+    "description": "Summarize Teams and follow up",
+    "icon": "./plugin-icons/teams.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/teams",
+    "marketplace": "openai-curated",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "template-creator",
+    "name": "Template Creator",
+    "description": "Create or update reusable templates from reference content",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-primary-runtime",
+    "icon": "./plugin-icons/template-creator.svg",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "temporal",
+    "name": "Temporal",
+    "category": "Developer Tools",
+    "description": "Develop with Temporal",
+    "icon": "./plugin-icons/temporal.svg",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/temporal",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "temporal-cloud-setup",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/temporal/skills/temporal-cloud-setup/SKILL.md"
+      },
+      {
+        "name": "temporal-developer",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/temporal/skills/temporal-developer/SKILL.md"
+      },
+      {
+        "name": "temporal-ops",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/temporal/skills/temporal-ops/SKILL.md"
+      },
+      {
+        "name": "temporal-serverless",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/temporal/skills/temporal-serverless/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "test-android-apps",
+    "name": "Test Android Apps",
+    "category": "Developer Tools",
+    "description": "Reproduce issues, inspect UI, and capture performance evidence from Android emulators",
+    "icon": "./plugin-icons/test-android-apps.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/test-android-apps",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "android-emulator-qa",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/test-android-apps/skills/android-emulator-qa/SKILL.md"
+      },
+      {
+        "name": "android-performance",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/test-android-apps/skills/android-performance/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "twilio-developer-kit",
+    "name": "Twilio Developer Kit",
+    "category": "Developer Tools",
+    "description": "Twilio Skills for building, debugging, and shipping on Twilio",
+    "icon": "./plugin-icons/twilio-developer-kit.svg",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "twilio-account-setup",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-account-setup/SKILL.md"
+      },
+      {
+        "name": "twilio-agent-augmentation-architect",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-agent-augmentation-architect/SKILL.md"
+      },
+      {
+        "name": "twilio-agent-connect",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-agent-connect/SKILL.md"
+      },
+      {
+        "name": "twilio-ai-agent-architect",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-ai-agent-architect/SKILL.md"
+      },
+      {
+        "name": "twilio-call-recordings",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-call-recordings/SKILL.md"
+      },
+      {
+        "name": "twilio-cli-reference",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-cli-reference/SKILL.md"
+      },
+      {
+        "name": "twilio-compliance-onboarding",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-compliance-onboarding/SKILL.md"
+      },
+      {
+        "name": "twilio-compliance-traffic",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-compliance-traffic/SKILL.md"
+      },
+      {
+        "name": "twilio-conference-calls",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-conference-calls/SKILL.md"
+      },
+      {
+        "name": "twilio-content-template-builder",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-content-template-builder/SKILL.md"
+      },
+      {
+        "name": "twilio-conversation-intelligence",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-conversation-intelligence/SKILL.md"
+      },
+      {
+        "name": "twilio-conversation-orchestrator",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-conversation-orchestrator/SKILL.md"
+      },
+      {
+        "name": "twilio-conversations-classic-api",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-conversations-classic-api/SKILL.md"
+      },
+      {
+        "name": "twilio-customer-memory",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-customer-memory/SKILL.md"
+      },
+      {
+        "name": "twilio-customer-support-architect",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-customer-support-architect/SKILL.md"
+      },
+      {
+        "name": "twilio-debugging-observability",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-debugging-observability/SKILL.md"
+      },
+      {
+        "name": "twilio-email-deliverability-advisor",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-email-deliverability-advisor/SKILL.md"
+      },
+      {
+        "name": "twilio-email-send",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-email-send/SKILL.md"
+      },
+      {
+        "name": "twilio-enterprise-knowledge",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-enterprise-knowledge/SKILL.md"
+      },
+      {
+        "name": "twilio-iam-auth-setup",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-iam-auth-setup/SKILL.md"
+      },
+      {
+        "name": "twilio-identity-verification-advisor",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-identity-verification-advisor/SKILL.md"
+      },
+      {
+        "name": "twilio-lookup-phone-intelligence",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-lookup-phone-intelligence/SKILL.md"
+      },
+      {
+        "name": "twilio-marketing-promotions-advisor",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-marketing-promotions-advisor/SKILL.md"
+      },
+      {
+        "name": "twilio-messaging-channel-advisor",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-messaging-channel-advisor/SKILL.md"
+      },
+      {
+        "name": "twilio-messaging-overview",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-messaging-overview/SKILL.md"
+      },
+      {
+        "name": "twilio-messaging-services",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-messaging-services/SKILL.md"
+      },
+      {
+        "name": "twilio-messaging-webhooks",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-messaging-webhooks/SKILL.md"
+      },
+      {
+        "name": "twilio-notifications-alerts-advisor",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-notifications-alerts-advisor/SKILL.md"
+      },
+      {
+        "name": "twilio-numbers-senders",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-numbers-senders/SKILL.md"
+      },
+      {
+        "name": "twilio-organizations-setup",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-organizations-setup/SKILL.md"
+      },
+      {
+        "name": "twilio-rcs-messaging",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-rcs-messaging/SKILL.md"
+      },
+      {
+        "name": "twilio-regulatory-compliance-bundles",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-regulatory-compliance-bundles/SKILL.md"
+      },
+      {
+        "name": "twilio-reliability-patterns",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-reliability-patterns/SKILL.md"
+      },
+      {
+        "name": "twilio-security-api-auth",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-security-api-auth/SKILL.md"
+      },
+      {
+        "name": "twilio-security-compliance-hipaa",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-security-compliance-hipaa/SKILL.md"
+      },
+      {
+        "name": "twilio-security-hardening",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-security-hardening/SKILL.md"
+      },
+      {
+        "name": "twilio-send-message",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-send-message/SKILL.md"
+      },
+      {
+        "name": "twilio-sendgrid-account-setup",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-sendgrid-account-setup/SKILL.md"
+      },
+      {
+        "name": "twilio-sendgrid-deliverability-advisor",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-sendgrid-deliverability-advisor/SKILL.md"
+      },
+      {
+        "name": "twilio-sendgrid-email-send",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-sendgrid-email-send/SKILL.md"
+      },
+      {
+        "name": "twilio-sendgrid-email-settings",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-sendgrid-email-settings/SKILL.md"
+      },
+      {
+        "name": "twilio-sendgrid-engagement-quality",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-sendgrid-engagement-quality/SKILL.md"
+      },
+      {
+        "name": "twilio-sendgrid-inbound-parse",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-sendgrid-inbound-parse/SKILL.md"
+      },
+      {
+        "name": "twilio-sendgrid-suppressions",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-sendgrid-suppressions/SKILL.md"
+      },
+      {
+        "name": "twilio-sendgrid-webhooks",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-sendgrid-webhooks/SKILL.md"
+      },
+      {
+        "name": "twilio-sms-isv-setup",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-sms-isv-setup/SKILL.md"
+      },
+      {
+        "name": "twilio-sms-send-message",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-sms-send-message/SKILL.md"
+      },
+      {
+        "name": "twilio-taskrouter-routing",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-taskrouter-routing/SKILL.md"
+      },
+      {
+        "name": "twilio-verify-send-otp",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-verify-send-otp/SKILL.md"
+      },
+      {
+        "name": "twilio-voice-conversation-relay",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-voice-conversation-relay/SKILL.md"
+      },
+      {
+        "name": "twilio-voice-outbound-calls",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-voice-outbound-calls/SKILL.md"
+      },
+      {
+        "name": "twilio-voice-twiml",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-voice-twiml/SKILL.md"
+      },
+      {
+        "name": "twilio-webhook-architecture",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-webhook-architecture/SKILL.md"
+      },
+      {
+        "name": "twilio-whatsapp-manage-senders",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-whatsapp-manage-senders/SKILL.md"
+      },
+      {
+        "name": "twilio-whatsapp-send-message",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/skills/twilio-whatsapp-send-message/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "category": "Developer Tools",
+    "description": "Build and deploy web apps and agents",
+    "icon": "./plugin-icons/vercel.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "agent-browser-verify",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/agent-browser-verify/SKILL.md"
+      },
+      {
+        "name": "agent-browser",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/agent-browser/SKILL.md"
+      },
+      {
+        "name": "ai-elements",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/ai-elements/SKILL.md"
+      },
+      {
+        "name": "ai-gateway",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/ai-gateway/SKILL.md"
+      },
+      {
+        "name": "ai-generation-persistence",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/ai-generation-persistence/SKILL.md"
+      },
+      {
+        "name": "ai-sdk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/ai-sdk/SKILL.md"
+      },
+      {
+        "name": "auth",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/auth/SKILL.md"
+      },
+      {
+        "name": "bootstrap",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/bootstrap/SKILL.md"
+      },
+      {
+        "name": "cdn-caching",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/cdn-caching/SKILL.md"
+      },
+      {
+        "name": "chat-sdk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/chat-sdk/SKILL.md"
+      },
+      {
+        "name": "cms",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/cms/SKILL.md"
+      },
+      {
+        "name": "cron-jobs",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/cron-jobs/SKILL.md"
+      },
+      {
+        "name": "deployments-cicd",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/deployments-cicd/SKILL.md"
+      },
+      {
+        "name": "email",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/email/SKILL.md"
+      },
+      {
+        "name": "env-vars",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/env-vars/SKILL.md"
+      },
+      {
+        "name": "eve",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/eve/SKILL.md"
+      },
+      {
+        "name": "geist",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/geist/SKILL.md"
+      },
+      {
+        "name": "geistdocs",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/geistdocs/SKILL.md"
+      },
+      {
+        "name": "investigation-mode",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/investigation-mode/SKILL.md"
+      },
+      {
+        "name": "json-render",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/json-render/SKILL.md"
+      },
+      {
+        "name": "knowledge-update",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/knowledge-update/SKILL.md"
+      },
+      {
+        "name": "marketplace",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/marketplace/SKILL.md"
+      },
+      {
+        "name": "micro",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/micro/SKILL.md"
+      },
+      {
+        "name": "microfrontends",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/microfrontends/SKILL.md"
+      },
+      {
+        "name": "ncc",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/ncc/SKILL.md"
+      },
+      {
+        "name": "next-cache-components",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/next-cache-components/SKILL.md"
+      },
+      {
+        "name": "next-forge",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/next-forge/SKILL.md"
+      },
+      {
+        "name": "next-upgrade",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/next-upgrade/SKILL.md"
+      },
+      {
+        "name": "nextjs",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/nextjs/SKILL.md"
+      },
+      {
+        "name": "observability",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/observability/SKILL.md"
+      },
+      {
+        "name": "payments",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/payments/SKILL.md"
+      },
+      {
+        "name": "react-best-practices",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/react-best-practices/SKILL.md"
+      },
+      {
+        "name": "routing-middleware",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/routing-middleware/SKILL.md"
+      },
+      {
+        "name": "runtime-cache",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/runtime-cache/SKILL.md"
+      },
+      {
+        "name": "satori",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/satori/SKILL.md"
+      },
+      {
+        "name": "shadcn",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/shadcn/SKILL.md"
+      },
+      {
+        "name": "sign-in-with-vercel",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/sign-in-with-vercel/SKILL.md"
+      },
+      {
+        "name": "swr",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/swr/SKILL.md"
+      },
+      {
+        "name": "turbopack",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/turbopack/SKILL.md"
+      },
+      {
+        "name": "turborepo",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/turborepo/SKILL.md"
+      },
+      {
+        "name": "v0-dev",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/v0-dev/SKILL.md"
+      },
+      {
+        "name": "vercel-agent",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/vercel-agent/SKILL.md"
+      },
+      {
+        "name": "vercel-api",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/vercel-api/SKILL.md"
+      },
+      {
+        "name": "vercel-cli",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/vercel-cli/SKILL.md"
+      },
+      {
+        "name": "vercel-connect",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/vercel-connect/SKILL.md"
+      },
+      {
+        "name": "vercel-firewall",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/vercel-firewall/SKILL.md"
+      },
+      {
+        "name": "vercel-flags",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/vercel-flags/SKILL.md"
+      },
+      {
+        "name": "vercel-functions",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/vercel-functions/SKILL.md"
+      },
+      {
+        "name": "vercel-queues",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/vercel-queues/SKILL.md"
+      },
+      {
+        "name": "vercel-sandbox",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/vercel-sandbox/SKILL.md"
+      },
+      {
+        "name": "vercel-services",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/vercel-services/SKILL.md"
+      },
+      {
+        "name": "vercel-storage",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/vercel-storage/SKILL.md"
+      },
+      {
+        "name": "verification",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/verification/SKILL.md"
+      },
+      {
+        "name": "workflow",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/skills/workflow/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "vercel",
+        "transport": "http",
+        "url": "https://mcp.vercel.com"
+      }
+    ],
+    "apiMarketplace": "openai-api-curated"
+  },
+  {
+    "id": "visualize",
+    "name": "Visualize",
+    "description": "Create interactive visuals",
+    "category": "Codex runtime",
+    "hostOnly": true,
+    "marketplace": "openai-bundled",
+    "icon": "./plugin-icons/visualize.svg",
+    "source": "https://developers.openai.com/codex/plugins/",
+    "skills": [],
+    "servers": []
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "category": "Communication",
+    "description": "Smart meeting insights from Zoom",
+    "icon": "./plugin-icons/zoom.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "build-zoom-bot",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/build-zoom-bot/SKILL.md"
+      },
+      {
+        "name": "build-zoom-meeting-app",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/build-zoom-meeting-app/SKILL.md"
+      },
+      {
+        "name": "choose-zoom-approach",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/choose-zoom-approach/SKILL.md"
+      },
+      {
+        "name": "cobrowse-sdk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/cobrowse-sdk/SKILL.md"
+      },
+      {
+        "name": "contact-center",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/contact-center/SKILL.md"
+      },
+      {
+        "name": "debug-zoom-integration",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/debug-zoom-integration/SKILL.md"
+      },
+      {
+        "name": "debug-zoom",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/debug-zoom/SKILL.md"
+      },
+      {
+        "name": "general",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/general/SKILL.md"
+      },
+      {
+        "name": "meeting-sdk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/meeting-sdk/SKILL.md"
+      },
+      {
+        "name": "oauth",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/oauth/SKILL.md"
+      },
+      {
+        "name": "phone",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/phone/SKILL.md"
+      },
+      {
+        "name": "plan-zoom-integration",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/plan-zoom-integration/SKILL.md"
+      },
+      {
+        "name": "plan-zoom-product",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/plan-zoom-product/SKILL.md"
+      },
+      {
+        "name": "probe-sdk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/probe-sdk/SKILL.md"
+      },
+      {
+        "name": "rest-api",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/rest-api/SKILL.md"
+      },
+      {
+        "name": "rivet-sdk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/rivet-sdk/SKILL.md"
+      },
+      {
+        "name": "rtms",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/rtms/SKILL.md"
+      },
+      {
+        "name": "scribe",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/scribe/SKILL.md"
+      },
+      {
+        "name": "setup-zoom-oauth",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/setup-zoom-oauth/SKILL.md"
+      },
+      {
+        "name": "start",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/start/SKILL.md"
+      },
+      {
+        "name": "team-chat",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/team-chat/SKILL.md"
+      },
+      {
+        "name": "ui-toolkit",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/ui-toolkit/SKILL.md"
+      },
+      {
+        "name": "video-sdk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/video-sdk/SKILL.md"
+      },
+      {
+        "name": "virtual-agent",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/virtual-agent/SKILL.md"
+      },
+      {
+        "name": "webhooks",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/webhooks/SKILL.md"
+      },
+      {
+        "name": "websockets",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/websockets/SKILL.md"
+      },
+      {
+        "name": "zoom-apps-sdk",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/skills/zoom-apps-sdk/SKILL.md"
+      }
+    ],
+    "servers": [
+      {
+        "name": "zoom",
+        "transport": "http",
+        "url": "https://mcp.zoom.us/mcp/meeting/streamable"
+      }
+    ]
+  },
+  {
+    "id": "zotero",
+    "name": "Zotero",
+    "category": "Education & Research",
+    "description": "Find papers and add citations from Zotero",
+    "icon": "./plugin-icons/zotero.png",
+    "source": "https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zotero",
+    "marketplace": "openai-curated",
+    "skills": [
+      {
+        "name": "zotero",
+        "url": "https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zotero/skills/zotero/SKILL.md"
+      }
+    ],
+    "servers": [],
+    "apiMarketplace": "openai-api-curated"
+  }
+]

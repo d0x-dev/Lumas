@@ -1,0 +1,652 @@
+Plugin artwork identifies the respective publishers and products. All trademarks belong to their owners.
+
+adobe
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/adobe
+Icon: https://www.adobe.com/favicon.ico
+Publisher: Adobe Inc
+
+airtable
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/airtable
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/airtable/assets/logo.png
+Publisher: Airtable
+
+atlassian-rovo
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/atlassian-rovo
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/atlassian-rovo/assets/logo.png
+Publisher: Atlassian
+Declared plugin license: MIT
+
+aws-core
+Source: https://github.com/aws/agent-toolkit-for-aws/tree/00c9f0adaa5b0bcabccf1e436863f5e43b6727d9/plugins/aws-core
+Icon: https://aws.amazon.com/favicon.ico
+Publisher: Amazon Web Services
+Declared plugin license: Apache-2.0
+
+boltz-api-cli
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/boltz-api-cli
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/boltz-api-cli/assets/app-icon.png
+Publisher: Boltz
+Declared plugin license: MIT
+
+MIT License
+
+Copyright (c) 2026 Boltz
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+browser
+Icon: browser@openai-bundled 26.1120.50957, ./assets/browser.png
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+build-ios-apps
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-ios-apps/assets/app-icon.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+build-macos-apps
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-macos-apps/assets/app-icon.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+build-web-apps
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-apps
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-apps/assets/app-icon.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+build-web-data-visualization
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/assets/app-icon.svg
+Publisher: OpenAI
+Declared plugin license: MIT
+
+canva
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva/assets/logo.png
+Publisher: Canva Pty Ltd.
+
+chatcut
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/chatcut
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/chatcut/.codex-plugin/assets/logo.png
+Publisher: ChatCut
+Declared plugin license: GPL-3.0-only
+
+chrome
+Icon: chrome@openai-bundled 26.1120.50957, ./assets/google-chrome.png
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+circleci
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/circleci
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/circleci/assets/logo.png
+Publisher: CircleCI
+Declared plugin license: MIT
+
+clickup
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/clickup
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/clickup/assets/logo.png
+Publisher: ClickUp
+Declared plugin license: MIT
+
+cloudflare
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/cloudflare/assets/cloudflare.png
+Publisher: Cloudflare
+Declared plugin license: MIT
+
+coderabbit
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/coderabbit
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/coderabbit/assets/logo.png
+Publisher: CodeRabbit
+Declared plugin license: MIT
+
+codex-security
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/codex-security
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/codex-security/assets/logo.png
+Publisher: OpenAI
+Declared plugin license: Proprietary
+
+computer-use
+Icon: computer-use@openai-bundled 26.1120.50957, ./assets/app-icon.png
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+consensus
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/consensus
+Icon: https://consensus.app/favicon.svg
+Publisher: Consensus
+
+creative-production
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/creative-production
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/creative-production/assets/logo.png
+Publisher: OpenAI
+Declared plugin license: Proprietary
+
+crowdstrike-falcon-foundry
+Source: https://github.com/CrowdStrike/foundry-skills/tree/b6cdb942d4affaa5b5848b6f906545cf9de0c5af
+Icon: https://raw.githubusercontent.com/CrowdStrike/foundry-skills/b6cdb942d4affaa5b5848b6f906545cf9de0c5af/assets/crowdstrike-logo.png
+Publisher: CrowdStrike
+Declared plugin license: MIT
+
+MIT License
+
+Copyright (c) 2026-Present CrowdStrike, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+crowdstrike-falcon-fusion
+Source: https://github.com/CrowdStrike/fusion-skills/tree/3fc41d88ecf1f2a9c7231ed092bee0cef42c4e1b
+Icon: https://raw.githubusercontent.com/CrowdStrike/fusion-skills/3fc41d88ecf1f2a9c7231ed092bee0cef42c4e1b/assets/crowdstrike-logo.png
+Publisher: CrowdStrike
+Declared plugin license: MIT
+
+MIT License
+
+Copyright (c) 2026-Present CrowdStrike, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+data-analytics
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/data-analytics/assets/datascience.png
+Publisher: OpenAI
+Declared plugin license: Proprietary
+
+datadog
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/datadog
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/datadog/assets/logo.png
+Publisher: Datadog
+
+documents
+Icon: documents@openai-primary-runtime 26.1123.11515, ./assets/logo.png
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+dropbox
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/dropbox
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/dropbox/assets/logo.png
+Publisher: Dropbox
+
+expo
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/expo/assets/expo.png
+Publisher: Expo
+Declared plugin license: MIT
+
+The MIT License (MIT)
+
+Copyright (c) 2025-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+figma
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/assets/logo-padded.png
+Publisher: Figma
+Declared plugin license: LicenseRef-Figma-Developer-Terms
+
+Use of these Figma skills and related files ("Materials") is governed by the Figma Developer Terms (available at https://www.figma.com/legal/developer-terms/). By accessing, downloading, or using these Materials — including through automated systems or AI agents — you agree to the Figma Developer Terms.
+These Materials are currently offered as a Beta feature. Figma may modify, suspend, or discontinue them at any time without notice.
+
+game-studio
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/game-studio/assets/app-icon.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+github
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/github
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/github/assets/github.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+gmail
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/gmail
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/gmail/assets/gmail.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+google-calendar
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/google-calendar
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/google-calendar/assets/logo.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+google-drive
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/google-drive
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/google-drive/assets/logo.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+meet
+Publisher: Google
+Icon: https://fonts.gstatic.com/s/i/productlogos/meet_2020q4/v1/web-96dp/logo_meet_2020q4_color_2x_web_96dp.png
+
+granola
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/granola
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/granola/assets/logo.png
+Publisher: Granola
+Declared plugin license: MIT
+
+higgsfield
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/higgsfield
+Icon: https://higgsfield.ai/icon.png
+Publisher: Higgsfield AI, Inc.
+
+hyperframes
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/hyperframes
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/hyperframes/assets/logo.png
+Publisher: HeyGen
+Declared plugin license: Apache-2.0
+
+latex
+Icon: latex@openai-bundled 0.2.10, ./assets/latex.png
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+life-science-research
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/life-science-research/assets/app-icon.png
+Publisher: OpenAI
+Declared plugin license: Proprietary
+
+ngs-analysis
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/ngs-analysis
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/ngs-analysis/assets/app-icon.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+linear
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/linear
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/linear/assets/logo.png
+Publisher: Linear Orbit, Inc
+Declared plugin license: MIT
+
+lovable
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/lovable
+Icon: https://lovable.dev/favicon-96x96.png
+Publisher: Lovable Labs
+MCP endpoint documentation: https://docs.lovable.dev/integrations/lovable-mcp-server
+
+magicpath
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/magicpath
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/magicpath/assets/magicpath.png
+Publisher: MagicPathAI
+Declared plugin license: UNLICENSED
+
+mixpanel-headless
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/mixpanel-headless
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/mixpanel-headless/assets/logo.png
+Publisher: Mixpanel
+Declared plugin license: MIT
+
+MIT License
+
+Copyright (c) 2025 Jared McFarland
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+monday-com
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/monday-com
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/monday-com/assets/logo.png
+Publisher: monday.com
+
+notion
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/notion
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/notion/assets/notion.png
+Publisher: Notion
+Declared plugin license: MIT
+
+nvidia
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/nvidia/assets/nvidia.png
+Publisher: NVIDIA
+Declared plugin license: Apache-2.0 AND CC-BY-4.0
+
+openai-ads-conversions
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-ads-conversions
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-ads-conversions/assets/icon.svg
+Publisher: OpenAI
+Declared plugin license: Proprietary
+
+openai-developers
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-developers
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/openai-developers/assets/logo.png
+Publisher: OpenAI
+Declared plugin license: Proprietary
+
+outlook-calendar
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/outlook-calendar
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/outlook-calendar/assets/logo.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+outlook-email
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/outlook-email
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/outlook-email/assets/logo.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+pdf
+Icon: pdf@openai-primary-runtime 26.1123.11515, ./assets/logo.png
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+work-pets
+Icon: work-pets@openai-curated-remote 0.1.6, ./assets/egg.svg
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+plugin-eval
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/plugin-eval
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/plugin-eval/assets/plugin-eval.svg
+Publisher: OpenAI
+Declared plugin license: MIT
+
+plugin-management
+Icon: plugin-management@openai-curated-remote 0.1.0, ./assets/plugin-management.svg
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+posthog
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/posthog
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/posthog/assets/logo.png
+Publisher: PostHog Inc.
+Declared plugin license: MIT
+
+presentations
+Icon: presentations@openai-primary-runtime 26.1123.11515, ./assets/logo.png
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+product-design
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/product-design/assets/logo.png
+Publisher: OpenAI
+Declared plugin license: Proprietary
+
+public-equity-investing
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/public-equity-investing/assets/logo.png
+Publisher: OpenAI
+Declared plugin license: Proprietary
+
+qodo
+Source: https://github.com/qodo-ai/qodo-skills/tree/f3b3e0906d3bfd3834cc73853a106eae6ac3a651/codex-packages/qodo
+Icon: https://raw.githubusercontent.com/qodo-ai/qodo-skills/f3b3e0906d3bfd3834cc73853a106eae6ac3a651/codex-packages/qodo/assets/qodo.png
+Publisher: Qodo
+Declared plugin license: MIT
+
+remotion
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/remotion/.codex-plugin/assets/logo.png
+Publisher: Remotion
+Declared plugin license: MIT
+
+sentry
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/sentry
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/sentry/assets/sentry.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+sharepoint
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/sharepoint
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/sharepoint/assets/logo.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+shopify
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/shopify/assets/logo.png
+Publisher: Shopify
+
+slack
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/slack
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/slack/assets/logo.png
+Publisher: Slack
+Declared plugin license: MIT
+
+spreadsheets
+Icon: spreadsheets@openai-primary-runtime 26.1123.11515, ./assets/logo.png
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+stripe
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/stripe
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/stripe/assets/logo.png
+Publisher: Stripe
+
+supabase
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/supabase
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/supabase/assets/logo.png
+Publisher: Supabase
+Declared plugin license: MIT
+
+MIT License
+
+Copyright (c) 2025 Supabase
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+superpowers
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/superpowers/.codex-plugin/assets/logo.png
+Publisher: Jesse Vincent
+Declared plugin license: MIT
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+teams
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/teams
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/teams/assets/logo.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+template-creator
+Icon: template-creator@openai-primary-runtime 26.1123.11515, ./assets/logo.svg
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+temporal
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/temporal
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/temporal/.codex-plugin/assets/logo.svg
+Publisher: Temporal
+Declared plugin license: MIT
+
+MIT License
+
+Copyright (c) 2026 Temporal Technologies Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+test-android-apps
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/test-android-apps
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/test-android-apps/assets/app-icon.png
+Publisher: OpenAI
+Declared plugin license: MIT
+
+twilio-developer-kit
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/twilio-developer-kit/assets/logo.svg
+Publisher: Twilio
+Declared plugin license: MIT
+
+vercel
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/vercel/assets/logo.png
+Publisher: Vercel Labs
+Declared plugin license: Apache-2.0
+
+visualize
+Icon: visualize@openai-bundled 1.0.114, ./assets/visualize.svg
+Publisher: OpenAI
+Source: https://developers.openai.com/codex/plugins/
+
+zoom
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zoom/assets/logo.jpg
+Publisher: Zoom
+Declared plugin license: MIT
+
+MIT License
+
+Copyright (c) 2025 Zoom Video Communications, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+zotero
+Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zotero
+Icon: https://raw.githubusercontent.com/openai/plugins/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/zotero/assets/icon.png
+Publisher: OpenAI
+Declared plugin license: MIT
