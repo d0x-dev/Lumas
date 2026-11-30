@@ -1,6 +1,6 @@
 {
   "name": "lumas-desktop",
-  "version": "1.6.9",
+  "version": "1.7.0",
   "private": true,
   "description": "A local-first Windows AI agent desktop application",
   "main": "./out/main/index.js",
