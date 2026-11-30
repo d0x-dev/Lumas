@@ -1,5 +1,5 @@
 import { type ImgHTMLAttributes, useCallback, useEffect, useRef, useState } from 'react'
-import { FileText, Image as ImageIcon, LoaderCircle, Maximize2, X } from 'lucide-react'
+import { Check, Copy, Download, FileText, Image as ImageIcon, LoaderCircle, Maximize2, X } from 'lucide-react'
 import { ATTACHMENT_LIMITS, type Attachment } from '@shared/contracts'
 import './chat-attachments.css'
 
@@ -206,6 +206,176 @@ function ImageAttachmentRow({
   )
 }
 
+function GeneratedImageCard({
+  file,
+  messageStatus,
+}: {
+  file: Attachment
+  messageStatus?: string
+}) {
+  const [url, setUrl] = useState('')
+  const [loading, setLoading] = useState(false)
+  const [failed, setFailed] = useState(false)
+  const [previewOpen, setPreviewOpen] = useState(false)
+  const [dimensions, setDimensions] = useState<{ width: number; height: number } | null>(null)
+  const [copied, setCopied] = useState(false)
+  const objectUrlRef = useRef<string | undefined>(undefined)
+  const mountedRef = useRef(true)
+
+  const loadImage = useCallback(async () => {
+    if (!file.id) {
+      setFailed(true)
+      return ''
+    }
+    setLoading(true)
+    setFailed(false)
+    try {
+      const bytes = await window.lumas.getAttachmentImage(file.id)
+      if (!mountedRef.current) return ''
+      if (!bytes || !bytes.length) {
+        setFailed(true)
+        return ''
+      }
+      if (objectUrlRef.current) URL.revokeObjectURL(objectUrlRef.current)
+      const nextUrl = URL.createObjectURL(new Blob([new Uint8Array(bytes)], { type: file.mimeType }))
+      objectUrlRef.current = nextUrl
+      setUrl(nextUrl)
+      setFailed(false)
+      return nextUrl
+    } catch {
+      if (mountedRef.current) setFailed(true)
+      return ''
+    } finally {
+      if (mountedRef.current) setLoading(false)
+    }
+  }, [file.id, file.mimeType])
+
+  useEffect(() => {
+    mountedRef.current = true
+    return () => {
+      mountedRef.current = false
+      if (objectUrlRef.current) {
+        URL.revokeObjectURL(objectUrlRef.current)
+        objectUrlRef.current = undefined
+      }
+    }
+  }, [])
+
+  useEffect(() => {
+    if (!url && file.id) {
+      void loadImage()
+    }
+  }, [file.id, messageStatus, url, loadImage])
+
+  function handleCopyPath(e: React.MouseEvent) {
+    e.stopPropagation()
+    if (file.path) {
+      void navigator.clipboard.writeText(file.path)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    }
+  }
+
+  function handleDownload(e: React.MouseEvent) {
+    e.stopPropagation()
+    if (!url) return
+    const a = document.createElement('a')
+    a.href = url
+    a.download = file.name || 'generated_image.png'
+    document.body.appendChild(a)
+    a.click()
+    document.body.removeChild(a)
+  }
+
+  return (
+    <>
+      <div className="generated-image-box" onClick={() => setPreviewOpen(true)}>
+        <div className="generated-image-stage">
+          {url && !failed ? (
+            <img
+              src={url}
+              alt={file.name}
+              className="generated-image-content"
+              onLoad={(e) => {
+                const img = e.currentTarget
+                if (img.naturalWidth && img.naturalHeight) {
+                  setDimensions({ width: img.naturalWidth, height: img.naturalHeight })
+                }
+              }}
+              onError={() => setFailed(true)}
+            />
+          ) : loading ? (
+            <div className="generated-image-loader">
+              <LoaderCircle size={28} className="spin" />
+              <span>Rendering image…</span>
+            </div>
+          ) : (
+            <div className="generated-image-loader">
+              <ImageIcon size={32} />
+              <span>Failed to load image preview</span>
+            </div>
+          )}
+
+          {/* Action Overlay */}
+          <div className="generated-image-overlay">
+            <div className="generated-image-meta">
+              <span className="generated-image-title" title={file.name}>{file.name}</span>
+              {dimensions && (
+                <span className="generated-image-res">
+                  {dimensions.width} × {dimensions.height}
+                </span>
+              )}
+            </div>
+            <div className="generated-image-actions">
+              {file.path && (
+                <button
+                  type="button"
+                  className="image-card-btn"
+                  title="Copy file path"
+                  onClick={handleCopyPath}
+                >
+                  {copied ? <Check size={13} /> : <Copy size={13} />}
+                  <span>{copied ? 'Copied' : 'Path'}</span>
+                </button>
+              )}
+              {url && (
+                <button
+                  type="button"
+                  className="image-card-btn"
+                  title="Download image"
+                  onClick={handleDownload}
+                >
+                  <Download size={13} />
+                  <span>Save</span>
+                </button>
+              )}
+              <button
+                type="button"
+                className="image-card-btn primary"
+                title="View full resolution"
+                onClick={() => setPreviewOpen(true)}
+              >
+                <Maximize2 size={13} />
+                <span>Zoom</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {previewOpen && (
+        <ImagePreviewModal
+          src={url}
+          title={file.name}
+          loading={loading}
+          failed={failed && !loading}
+          onClose={() => setPreviewOpen(false)}
+        />
+      )}
+    </>
+  )
+}
+
 export function MarkdownImage({ src, alt, ...rest }: ImgHTMLAttributes<HTMLImageElement>) {
   const [previewOpen, setPreviewOpen] = useState(false)
   if (!src) return null
@@ -239,15 +409,23 @@ export function ChatAttachments({
 }) {
   if (!files.length) return null
   return (
-    <div className="chat-attachments" aria-label={remove ? 'Draft attachments' : 'Message attachments'}>
+    <div className={`chat-attachments ${!remove ? 'has-generated-cards' : ''}`} aria-label={remove ? 'Draft attachments' : 'Message attachments'}>
       {files.map((file, i) =>
         file.mimeType.startsWith('image/') && file.id ? (
-          <ImageAttachmentRow
-            key={`${file.id}:${i}`}
-            file={file}
-            messageStatus={status}
-            onRemove={remove ? () => remove(i) : undefined}
-          />
+          remove ? (
+            <ImageAttachmentRow
+              key={`${file.id}:${i}`}
+              file={file}
+              messageStatus={status}
+              onRemove={() => remove(i)}
+            />
+          ) : (
+            <GeneratedImageCard
+              key={`${file.id}:${i}`}
+              file={file}
+              messageStatus={status}
+            />
+          )
         ) : (
           <div className="chat-attachment" key={`${file.id || file.name}:${i}`}>
             <FileText size={17} />

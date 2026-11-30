@@ -186,7 +186,13 @@ Follow these operating rules strictly:
    - Whenever the user asks you to generate, create, draw, paint, render, design, illustrate, or sketch an image, artwork, wallpaper, photo, logo, or visual concept:
      IMMEDIATELY call generate_image(prompt="...") with a rich, descriptive visual prompt!
    - NEVER say "I am a text-only AI model and cannot generate images", "I cannot create visual art", or "I don't have image generation capabilities". You CAN and MUST generate images using generate_image!
-   - Images are automatically saved locally to disk and attached to the conversation with full zoom preview.`
+   - Images are automatically saved locally to disk and attached to the conversation with full zoom preview.
+10. PLUGINS & CONNECTED ACCOUNTS (ALWAYS AVAILABLE VIA manage_plugins):
+   - Whenever the user asks to check, inspect, test, or list plugins or connected accounts (Cloudflare, Vercel, Gmail, Google Meet, Microsoft Outlook, Teams, SharePoint):
+     IMMEDIATELY call manage_plugins(action="list") or manage_plugins(action="check", service="...")!
+   - When asked whether the Cloudflare plugin can be used for image generation:
+     Call manage_plugins(action="check_image_gen", service="cloudflare")!
+     Cloudflare plugin accounts (with an API token) can directly power FLUX.1 Schnell image generation via Cloudflare Workers AI with 10,000 free Neurons/day!`
 
 const AGENT_TOOLS: ToolDefinition[] = [
   {
@@ -602,6 +608,34 @@ const AGENT_TOOLS: ToolDefinition[] = [
       required: ['prompt'],
     },
   },
+  {
+    name: 'manage_plugins',
+    description:
+      'Inspect, list, check, and test connected plugins and accounts in Lumas (Cloudflare, Vercel, Gmail, Google Meet, Microsoft Outlook, Teams, SharePoint). Supports checking whether Cloudflare plugin account has Workers AI image generation permissions.',
+    parameters: {
+      type: 'object',
+      properties: {
+        action: {
+          type: 'string',
+          enum: ['list', 'accounts', 'check', 'check_image_gen', 'read'],
+          description: 'Action to perform: "list" or "accounts" to list installed plugin accounts; "check" to test credentials; "check_image_gen" to check if Cloudflare has Workers AI image generation permissions; "read" to query plugin resources.',
+        },
+        service: {
+          type: 'string',
+          description: 'Service name: cloudflare, vercel, gmail, meet, outlook-email, outlook-calendar, sharepoint, teams',
+        },
+        accountId: {
+          type: 'string',
+          description: 'Optional account ID for specific account actions',
+        },
+        query: {
+          type: 'string',
+          description: 'Optional search query for read action',
+        },
+      },
+      required: ['action'],
+    },
+  },
 ]
 
 const MAX_STEP_TERMINAL_CHARS = 32_768
@@ -619,7 +653,7 @@ const READ_ONLY_TOOL_NAMES = new Set([
   'system_info',
 ])
 
-const BUILTIN_GLOBAL_TOOLS = new Set(['manage_providers', 'manage_skills', 'manage_mcp_servers', 'read_plugin', 'computer_control', 'generate_image'])
+const BUILTIN_GLOBAL_TOOLS = new Set(['manage_providers', 'manage_skills', 'manage_mcp_servers', 'manage_plugins', 'read_plugin', 'computer_control', 'generate_image'])
 
 function availableTools(settings: AppSettings, mode: ChatMode, hasBrowser = true): ToolDefinition[] {
   if (mode === 'chat') {
@@ -780,6 +814,16 @@ function formatToolStepMeta(
       return {
         label: args.action === 'add' ? 'Configure MCP' : 'Manage MCP',
         detail: typeof args.name === 'string' ? args.name : typeof args.command === 'string' ? args.command : typeof args.action === 'string' ? args.action : undefined,
+      }
+    case 'manage_plugins':
+      return {
+        label: args.action === 'check_image_gen' ? 'Check Cloudflare Image Gen' : args.action === 'check' ? 'Test plugin connection' : 'Inspect plugins',
+        detail: typeof args.service === 'string' ? args.service : typeof args.action === 'string' ? args.action : undefined,
+      }
+    case 'read_plugin':
+      return {
+        label: 'Read plugin data',
+        detail: typeof args.service === 'string' ? args.service : undefined,
       }
     default:
       if (toolName.startsWith('mcp__')) {
@@ -2630,9 +2674,38 @@ export class AgentOrchestrator {
               }
             })
             .find(p => Boolean(p.apiKey && p.accountId && p.accountId !== '{ACCOUNT_ID}'))
-          const cloudflareConfig = cfProv?.apiKey && cfProv?.accountId
+          let cloudflareConfig = cfProv?.apiKey && cfProv?.accountId
             ? { accountId: cfProv.accountId, apiToken: cfProv.apiKey }
             : undefined
+
+          if (!cloudflareConfig) {
+            try {
+              const cfPlugin = this.db.listPluginAccounts().find(a => a.enabled && a.service === 'cloudflare')
+              if (cfPlugin) {
+                const credsRaw = this.db.readPluginCredentials(cfPlugin.id)
+                if (credsRaw) {
+                  const creds = JSON.parse(credsRaw) as { token?: string }
+                  if (creds.token) {
+                    const accRes = await fetch('https://api.cloudflare.com/client/v4/accounts', {
+                      headers: { Authorization: `Bearer ${creds.token}` },
+                      signal: AbortSignal.timeout(6000),
+                    })
+                    if (accRes.ok) {
+                      const data = (await accRes.json()) as { success: boolean; result?: Array<{ id: string }> }
+                      if (data.success && data.result?.[0]?.id) {
+                        cloudflareConfig = {
+                          accountId: data.result[0].id,
+                          apiToken: creds.token,
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            } catch {
+              // fallback gracefully
+            }
+          }
 
           const generated = await generateImage({
             prompt,
@@ -3737,6 +3810,163 @@ export class AgentOrchestrator {
           }
           this.emitEvent({ type: 'settings_updated', settings: nextSettings })
           output = JSON.stringify({ action, server: found.name, totalMcpServers: nextSettings.mcpServers?.length ?? 0 }, null, 2)
+          break
+        }
+
+        case 'manage_plugins': {
+          const action = typeof args.action === 'string' ? args.action : 'list'
+          const service = typeof args.service === 'string' ? args.service : undefined
+
+          if (action === 'check_image_gen' || (action === 'check' && service === 'cloudflare')) {
+            const cfAccounts = this.db.listPluginAccounts().filter(a => a.service === 'cloudflare')
+            if (cfAccounts.length === 0) {
+              output = JSON.stringify({
+                hasCloudflarePlugin: false,
+                canGenerateImages: false,
+                message: 'No Cloudflare plugin account connected. You can connect Cloudflare in the Plugins tab by providing your Cloudflare API token. Cloudflare Workers AI offers 10,000 free Neurons daily to generate high-resolution FLUX.1 Schnell images.',
+              }, null, 2)
+              break
+            }
+
+            const targetAcc = cfAccounts.find(a => a.enabled) || cfAccounts[0]
+            let token: string | undefined
+            try {
+              const credsRaw = this.db.readPluginCredentials(targetAcc.id)
+              if (credsRaw) {
+                const creds = JSON.parse(credsRaw) as { token?: string }
+                token = creds.token
+              }
+            } catch {
+              // unable to read
+            }
+
+            if (!token) {
+              output = JSON.stringify({
+                hasCloudflarePlugin: true,
+                service: 'cloudflare',
+                canGenerateImages: false,
+                error: 'Could not decrypt or read Cloudflare API token.',
+                message: 'Cloudflare plugin is present but credentials could not be read. Please reconnect the account in Plugins.',
+              }, null, 2)
+              break
+            }
+
+            // Step 1: Verify token & discover Account ID
+            try {
+              const accRes = await fetch('https://api.cloudflare.com/client/v4/accounts', {
+                headers: { Authorization: `Bearer ${token}` },
+                signal: AbortSignal.timeout(8000),
+              })
+              if (!accRes.ok) {
+                output = JSON.stringify({
+                  hasCloudflarePlugin: true,
+                  service: 'cloudflare',
+                  validToken: false,
+                  status: accRes.status,
+                  canGenerateImages: false,
+                  message: `Cloudflare API returned HTTP ${accRes.status}. Your API token may be invalid, expired, or missing account permissions. Reconnect your token in Plugins.`,
+                }, null, 2)
+                break
+              }
+
+              const accData = (await accRes.json()) as { success: boolean; result?: Array<{ id: string; name?: string }> }
+              const accountsList = accData.result || []
+              if (!accData.success || accountsList.length === 0) {
+                output = JSON.stringify({
+                  hasCloudflarePlugin: true,
+                  service: 'cloudflare',
+                  validToken: false,
+                  canGenerateImages: false,
+                  message: 'No active Cloudflare accounts found for this token. Ensure the API token has Account:Read access.',
+                }, null, 2)
+                break
+              }
+
+              const cfAccount = accountsList[0]
+
+              // Step 2: Check Workers AI permissions
+              const aiTestRes = await fetch(`https://api.cloudflare.com/client/v4/accounts/${cfAccount.id}/ai/models/search?search=flux`, {
+                headers: { Authorization: `Bearer ${token}` },
+                signal: AbortSignal.timeout(8000),
+              })
+
+              if (aiTestRes.ok) {
+                output = JSON.stringify({
+                  success: true,
+                  hasCloudflarePlugin: true,
+                  service: 'cloudflare',
+                  accountName: cfAccount.name || 'Cloudflare Account',
+                  accountId: cfAccount.id,
+                  workersAiPermission: true,
+                  canGenerateImages: true,
+                  model: '@cf/black-forest-labs/flux-1-schnell',
+                  neuronsFreeDaily: 10000,
+                  message: `Yes! Your Cloudflare plugin account "${targetAcc.label}" has active Workers AI permissions. It can be used directly for high-speed FLUX.1 Schnell image generation with 10,000 free Neurons/day.`,
+                }, null, 2)
+              } else {
+                output = JSON.stringify({
+                  success: false,
+                  hasCloudflarePlugin: true,
+                  service: 'cloudflare',
+                  accountName: cfAccount.name,
+                  accountId: cfAccount.id,
+                  workersAiPermission: false,
+                  canGenerateImages: false,
+                  status: aiTestRes.status,
+                  message: `Your Cloudflare token is connected, but returned HTTP ${aiTestRes.status} when accessing Workers AI. To enable image generation, ensure your Cloudflare API token includes "Workers AI: Read" and "Workers AI: Edit" permissions in the Cloudflare Dashboard.`,
+                }, null, 2)
+              }
+            } catch (err: any) {
+              output = JSON.stringify({
+                hasCloudflarePlugin: true,
+                service: 'cloudflare',
+                canGenerateImages: false,
+                error: err?.message || 'Network error verifying Cloudflare Workers AI',
+              }, null, 2)
+            }
+            break
+          }
+
+          if (action === 'list' || action === 'accounts') {
+            const allAccounts = this.db.listPluginAccounts()
+            const filtered = service ? allAccounts.filter(a => a.service === service) : allAccounts
+            output = JSON.stringify({
+              total: filtered.length,
+              accounts: filtered.map(a => ({
+                id: a.id,
+                service: a.service,
+                label: a.label,
+                enabled: a.enabled,
+              })),
+            }, null, 2)
+            break
+          }
+
+          if (action === 'check') {
+            const accId = typeof args.accountId === 'string' ? args.accountId : undefined
+            if (!accId) {
+              const all = this.db.listPluginAccounts()
+              const target = service ? all.find(a => a.service === service) : all[0]
+              if (!target) throw new Error(`No connected account found${service ? ` for ${service}` : ''}`)
+              await this.pluginAccounts.test(target.id)
+              output = JSON.stringify({ success: true, testedAccount: target.label, service: target.service }, null, 2)
+            } else {
+              await this.pluginAccounts.test(accId)
+              output = JSON.stringify({ success: true, testedAccountId: accId }, null, 2)
+            }
+            break
+          }
+
+          if (action === 'read') {
+            output = await this.pluginAccounts.run(args, signal)
+            break
+          }
+
+          throw new Error(`Unsupported manage_plugins action: ${action}`)
+        }
+
+        case 'read_plugin': {
+          output = await this.pluginAccounts.run(args, signal)
           break
         }
 
