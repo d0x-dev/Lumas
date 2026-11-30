@@ -2617,6 +2617,23 @@ export class AgentOrchestrator {
             .find(p => Boolean(p?.apiKey))
           const pollinationsApiKey = pollProv?.apiKey || process.env.POLLINATIONS_API_KEY
 
+          const cfProv = allProviders
+            .filter(p => p.enabled && (p.kind === 'cloudflare' || p.id === 'preset-cloudflare' || p.name.toLowerCase().includes('cloudflare') || p.baseUrl.includes('cloudflare')))
+            .map(p => {
+              const dec = this.db.getDecryptedProvider(p.id)
+              const match = p.baseUrl.match(/\/accounts\/([^/]+)/i)
+              const parsedAcc = match && match[1] !== '{ACCOUNT_ID}' ? match[1] : undefined
+              const accountId = dec?.record.accountId || parsedAcc
+              return {
+                apiKey: dec?.apiKey,
+                accountId,
+              }
+            })
+            .find(p => Boolean(p.apiKey && p.accountId && p.accountId !== '{ACCOUNT_ID}'))
+          const cloudflareConfig = cfProv?.apiKey && cfProv?.accountId
+            ? { accountId: cfProv.accountId, apiToken: cfProv.apiKey }
+            : undefined
+
           const generated = await generateImage({
             prompt,
             style: typeof args.style === 'string' ? args.style : undefined,
@@ -2631,6 +2648,7 @@ export class AgentOrchestrator {
             geminiApiKey,
             openaiConfig,
             pollinationsApiKey,
+            cloudflareConfig,
             onStatus: (statusMsg) => {
               step.label = statusMsg
               turn.upsertStep(step)

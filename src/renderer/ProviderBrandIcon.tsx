@@ -8,6 +8,8 @@ export const POPULAR_PROVIDER_KINDS: readonly ProviderKind[] = [
   'gemini',
   'openrouter',
   'nvidia',
+  'cloudflare',
+  'pollinations',
   'vercel',
   'deepseek',
   'groq',

@@ -31,6 +31,7 @@ export interface GenerateImageOptions {
   geminiApiKey?: string
   openaiConfig?: { baseUrl: string; apiKey: string }
   pollinationsApiKey?: string
+  cloudflareConfig?: { accountId: string; apiToken: string }
   onStatus?: (msg: string) => void
 }
 
@@ -75,6 +76,78 @@ function clampDimension(val: number, fallback: number): number {
 
 function sanitizeFilename(name: string): string {
   return name.replace(/[<>:"/\\|?*\x00-\x1F]/g, '_').replace(/_+/g, '_').trim()
+}
+
+/**
+ * Attempt to generate an image using Cloudflare Workers AI (@cf/black-forest-labs/flux-1-schnell).
+ * Cloudflare offers 10,000 free Neurons/day.
+ */
+async function tryCloudflareWorkersAI(
+  prompt: string,
+  accountId: string,
+  apiToken: string,
+  signal?: AbortSignal,
+  onStatus?: (msg: string) => void,
+): Promise<{ buffer: Buffer; mimeType: string; modelName: string } | null> {
+  const models = [
+    '@cf/black-forest-labs/flux-1-schnell',
+    '@cf/bytedance/stable-diffusion-xl-lightning',
+    '@cf/stabilityai/stable-diffusion-xl-base-1.0',
+  ]
+
+  const cleanAcc = accountId.trim()
+  const cleanToken = apiToken.trim()
+  if (!cleanAcc || !cleanToken) return null
+
+  for (const model of models) {
+    if (signal?.aborted) return null
+    try {
+      const short = model.split('/').pop() || model
+      onStatus?.(`Generating with Cloudflare Workers AI (${short})…`)
+      const url = `https://api.cloudflare.com/client/v4/accounts/${cleanAcc}/ai/run/${model}`
+
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${cleanToken}`,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          prompt,
+          num_steps: model.includes('schnell') ? 4 : model.includes('lightning') ? 8 : 20,
+        }),
+        signal,
+      })
+
+      if (!res.ok) continue
+
+      const ct = (res.headers.get('content-type') || '').toLowerCase()
+      if (ct.includes('application/json')) {
+        const json = (await res.json()) as Record<string, unknown>
+        const result = json.result as Record<string, unknown> | undefined
+        const b64 = ((result?.image as string) || (json.image as string)) as string | undefined
+        if (typeof b64 === 'string' && b64.length > 500) {
+          return {
+            buffer: Buffer.from(b64, 'base64'),
+            mimeType: 'image/jpeg',
+            modelName: `Cloudflare ${short}`,
+          }
+        }
+      } else {
+        const buf = Buffer.from(await res.arrayBuffer())
+        if (buf.length > 1000) {
+          return {
+            buffer: buf,
+            mimeType: ct.includes('png') ? 'image/png' : 'image/jpeg',
+            modelName: `Cloudflare ${short}`,
+          }
+        }
+      }
+    } catch {
+      // Continue to next Cloudflare model
+    }
+  }
+  return null
 }
 
 /**
@@ -312,9 +385,27 @@ export async function generateImage(options: GenerateImageOptions): Promise<Gene
   let usedModel = selectedModel
 
   // ==========================================
-  // Engine Attempt 1: Gemini Imagen 3 (if key configured)
+  // Engine Attempt 1: Cloudflare Workers AI (FLUX.1 Schnell - 10k free Neurons/day)
   // ==========================================
-  if (options.geminiApiKey) {
+  if (options.cloudflareConfig?.accountId && options.cloudflareConfig?.apiToken) {
+    const cfRes = await tryCloudflareWorkersAI(
+      enrichedPrompt,
+      options.cloudflareConfig.accountId,
+      options.cloudflareConfig.apiToken,
+      options.signal,
+      options.onStatus,
+    )
+    if (cfRes) {
+      imageBuffer = cfRes.buffer
+      mimeType = cfRes.mimeType
+      usedModel = cfRes.modelName
+    }
+  }
+
+  // ==========================================
+  // Engine Attempt 2: Gemini Imagen 3 (if key configured)
+  // ==========================================
+  if (!imageBuffer && options.geminiApiKey) {
     options.onStatus?.('Generating with Google Imagen 3…')
     const geminiRes = await tryGeminiImagen(enrichedPrompt, options.geminiApiKey, aspectKey, options.signal)
     if (geminiRes) {

@@ -658,6 +658,11 @@ export class LumasDatabase {
           now,
         )
       }
+      this.db
+        .prepare(
+          "UPDATE providers SET model_id = '@cf/black-forest-labs/flux-1-schnell' WHERE id = 'preset-cloudflare' AND (model_id LIKE '%kimi%' OR model_id = '')",
+        )
+        .run()
     })()
 
     const existingSettings = this.getSettingValue<AppSettings>('app_settings')
