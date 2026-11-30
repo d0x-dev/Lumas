@@ -2597,6 +2597,26 @@ export class AgentOrchestrator {
           step.label = `Generating image: "${prompt.slice(0, 48)}..."`
           turn.upsertStep(step)
 
+          // Auto-discover user's configured provider keys for fallback image generation
+          const allProviders = this.db.listProviders()
+          const geminiProv = allProviders
+            .filter(p => p.enabled && (p.kind === 'gemini' || p.id === 'preset-gemini'))
+            .map(p => this.db.getDecryptedProvider(p.id))
+            .find(p => Boolean(p?.apiKey))
+          const geminiApiKey = geminiProv?.apiKey
+
+          const openaiProv = allProviders
+            .filter(p => p.enabled && (p.kind === 'openai' || p.kind === 'custom' || p.kind === 'openai_api'))
+            .map(p => this.db.getDecryptedProvider(p.id))
+            .find(p => Boolean(p?.apiKey && (p.record.baseUrl.includes('openai') || p.record.baseUrl.includes('rev9') || p.record.kind === 'openai')))
+          const openaiConfig = openaiProv?.apiKey ? { baseUrl: openaiProv.record.baseUrl, apiKey: openaiProv.apiKey } : undefined
+
+          const pollProv = allProviders
+            .filter(p => p.enabled && (p.name.toLowerCase().includes('pollination') || p.baseUrl.includes('pollinations')))
+            .map(p => this.db.getDecryptedProvider(p.id))
+            .find(p => Boolean(p?.apiKey))
+          const pollinationsApiKey = pollProv?.apiKey || process.env.POLLINATIONS_API_KEY
+
           const generated = await generateImage({
             prompt,
             style: typeof args.style === 'string' ? args.style : undefined,
@@ -2608,6 +2628,13 @@ export class AgentOrchestrator {
             filename: typeof args.filename === 'string' ? args.filename : undefined,
             workspaceRoot,
             signal,
+            geminiApiKey,
+            openaiConfig,
+            pollinationsApiKey,
+            onStatus: (statusMsg) => {
+              step.label = statusMsg
+              turn.upsertStep(step)
+            },
           })
 
           const imgId = randomUUID()

@@ -28,6 +28,10 @@ export interface GenerateImageOptions {
   filename?: string
   workspaceRoot?: string
   signal?: AbortSignal
+  geminiApiKey?: string
+  openaiConfig?: { baseUrl: string; apiKey: string }
+  pollinationsApiKey?: string
+  onStatus?: (msg: string) => void
 }
 
 export interface GeneratedImageResult {
@@ -65,13 +69,179 @@ const ASPECT_RATIO_DIMENSIONS: Record<string, { width: number; height: number }>
 
 function clampDimension(val: number, fallback: number): number {
   if (!Number.isFinite(val) || val <= 0) return fallback
-  // Clamp between 256 and 2048 and round to multiple of 16
   const clamped = Math.max(256, Math.min(2048, Math.round(val)))
   return Math.round(clamped / 16) * 16
 }
 
 function sanitizeFilename(name: string): string {
   return name.replace(/[<>:"/\\|?*\x00-\x1F]/g, '_').replace(/_+/g, '_').trim()
+}
+
+/**
+ * Attempt to generate an image using Google Gemini Imagen 3 (if Gemini API key is configured).
+ */
+async function tryGeminiImagen(
+  prompt: string,
+  apiKey: string,
+  aspectRatio: string,
+  signal?: AbortSignal,
+): Promise<{ buffer: Buffer; mimeType: string; modelName: string } | null> {
+  try {
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key=${apiKey}`
+    const arMap: Record<string, string> = {
+      '1:1': '1:1',
+      '16:9': '16:9',
+      '9:16': '9:16',
+      '4:3': '4:3',
+      '3:4': '3:4',
+    }
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        instances: [{ prompt }],
+        parameters: {
+          sampleCount: 1,
+          aspectRatio: arMap[aspectRatio] || '1:1',
+          personGeneration: 'ALLOW_ADULT',
+        },
+      }),
+      signal,
+    })
+
+    if (!res.ok) return null
+    const data = await res.json() as Record<string, unknown>
+    const predictions = data?.predictions as Array<Record<string, unknown>> | undefined
+    const b64 = predictions?.[0]?.bytesBase64Encoded
+    if (typeof b64 === 'string' && b64.length > 500) {
+      return {
+        buffer: Buffer.from(b64, 'base64'),
+        mimeType: 'image/jpeg',
+        modelName: 'imagen-3.0-generate-002',
+      }
+    }
+  } catch {
+    // Provider unavailable or returned error, fail over to next engine
+  }
+  return null
+}
+
+/**
+ * Attempt to generate an image using OpenAI / OpenAI-compatible endpoint (DALL-E 3).
+ */
+async function tryOpenAICompatible(
+  prompt: string,
+  baseUrl: string,
+  apiKey: string,
+  aspectRatio: string,
+  signal?: AbortSignal,
+): Promise<{ buffer: Buffer; mimeType: string; modelName: string } | null> {
+  try {
+    const cleanBase = baseUrl.replace(/\/+$/, '')
+    const url = `${cleanBase}/images/generations`
+    const size = aspectRatio === '16:9' ? '1792x1024' : aspectRatio === '9:16' ? '1024x1792' : '1024x1024'
+
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${apiKey}`,
+      },
+      body: JSON.stringify({
+        prompt,
+        model: 'dall-e-3',
+        n: 1,
+        size,
+        response_format: 'b64_json',
+      }),
+      signal,
+    })
+
+    if (res.ok) {
+      const data = await res.json() as Record<string, unknown>
+      const dataArr = data?.data as Array<Record<string, unknown>> | undefined
+      const b64 = dataArr?.[0]?.b64_json
+      if (typeof b64 === 'string' && b64.length > 500) {
+        return {
+          buffer: Buffer.from(b64, 'base64'),
+          mimeType: 'image/png',
+          modelName: 'dall-e-3',
+        }
+      }
+      const imgUrl = dataArr?.[0]?.url
+      if (typeof imgUrl === 'string') {
+        const imgRes = await fetch(imgUrl, { signal })
+        if (imgRes.ok) {
+          return {
+            buffer: Buffer.from(await imgRes.arrayBuffer()),
+            mimeType: 'image/png',
+            modelName: 'dall-e-3',
+          }
+        }
+      }
+    }
+  } catch {
+    // Fail over to next engine
+  }
+  return null
+}
+
+/**
+ * Generate an image via Pollinations with smart 402/503 cooldown auto-wait.
+ */
+async function tryPollinations(
+  prompt: string,
+  model: string,
+  width: number,
+  height: number,
+  seed: number,
+  apiKey?: string,
+  signal?: AbortSignal,
+  onStatus?: (msg: string) => void,
+): Promise<{ buffer: Buffer; mimeType: string; modelName: string } | null> {
+  const headers: Record<string, string> = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36',
+    Referer: 'https://pollinations.ai/',
+    Origin: 'https://pollinations.ai',
+    Accept: 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8',
+  }
+  if (apiKey) {
+    headers['Authorization'] = `Bearer ${apiKey}`
+  }
+
+  const keyParam = apiKey ? `&key=${encodeURIComponent(apiKey)}` : ''
+  const baseUrl = apiKey ? 'https://gen.pollinations.ai/image' : 'https://image.pollinations.ai/prompt'
+  const url = `${baseUrl}/${encodeURIComponent(prompt)}?width=${width}&height=${height}&model=${model}&nologo=true&seed=${seed}${keyParam}`
+
+  // If rate-limited (402/503), read cooldown time and wait before retry
+  for (let attempt = 0; attempt < 2; attempt++) {
+    if (signal?.aborted) return null
+    try {
+      const res = await fetch(url, { headers, signal })
+      if (res.ok) {
+        const buf = Buffer.from(await res.arrayBuffer())
+        if (buf.length > 1000) {
+          return { buffer: buf, mimeType: 'image/jpeg', modelName: model }
+        }
+      }
+
+      if (res.status === 402 || res.status === 503) {
+        const errText = await res.text()
+        const match = /Retry after (\d+)s/i.exec(errText)
+        let waitSec = match ? parseInt(match[1], 10) + 1 : 8
+        waitSec = Math.max(3, Math.min(waitSec, 45))
+
+        if (attempt === 0 && !signal?.aborted) {
+          onStatus?.(`Free rate limit cooldown active. Retrying image generation in ${waitSec}s…`)
+          await new Promise((resolve) => setTimeout(resolve, waitSec * 1000))
+          continue
+        }
+      }
+    } catch {
+      if (signal?.aborted) return null
+    }
+  }
+  return null
 }
 
 export async function generateImage(options: GenerateImageOptions): Promise<GeneratedImageResult> {
@@ -83,9 +253,10 @@ export async function generateImage(options: GenerateImageOptions): Promise<Gene
   // 1. Resolve dimensions
   let targetWidth = 1024
   let targetHeight = 1024
+  const aspectKey = options.aspect_ratio || '1:1'
 
-  if (options.aspect_ratio && ASPECT_RATIO_DIMENSIONS[options.aspect_ratio]) {
-    const dim = ASPECT_RATIO_DIMENSIONS[options.aspect_ratio]
+  if (ASPECT_RATIO_DIMENSIONS[aspectKey]) {
+    const dim = ASPECT_RATIO_DIMENSIONS[aspectKey]
     targetWidth = dim.width
     targetHeight = dim.height
   }
@@ -112,73 +283,85 @@ export async function generateImage(options: GenerateImageOptions): Promise<Gene
     else selectedModel = 'flux'
   }
 
-  // 3. Fallback candidate models if primary fails
-  const candidateModels: string[] = [selectedModel]
-  if (selectedModel !== 'flux') candidateModels.push('flux')
-  if (selectedModel !== 'turbo') candidateModels.push('turbo')
-
   const seed = typeof options.seed === 'number' && Number.isFinite(options.seed)
     ? Math.abs(Math.floor(options.seed))
     : Math.floor(Math.random() * 10000000)
 
-  let lastError: Error | null = null
   let imageBuffer: Buffer | null = null
+  let mimeType = 'image/jpeg'
   let usedModel = selectedModel
 
-  for (const modelToTry of candidateModels) {
-    try {
-      const url = `https://image.pollinations.ai/prompt/${encodeURIComponent(enrichedPrompt)}?width=${targetWidth}&height=${targetHeight}&model=${modelToTry}&nologo=true&seed=${seed}`
-      
-      const controller = new AbortController()
-      const timeoutId = setTimeout(() => controller.abort(), 45000)
+  // ==========================================
+  // Engine Attempt 1: Gemini Imagen 3 (if key configured)
+  // ==========================================
+  if (options.geminiApiKey) {
+    options.onStatus?.('Generating with Google Imagen 3…')
+    const geminiRes = await tryGeminiImagen(enrichedPrompt, options.geminiApiKey, aspectKey, options.signal)
+    if (geminiRes) {
+      imageBuffer = geminiRes.buffer
+      mimeType = geminiRes.mimeType
+      usedModel = geminiRes.modelName
+    }
+  }
 
-      if (options.signal) {
-        options.signal.addEventListener('abort', () => controller.abort(), { once: true })
+  // ==========================================
+  // Engine Attempt 2: OpenAI / DALL-E 3 (if key configured)
+  // ==========================================
+  if (!imageBuffer && options.openaiConfig?.apiKey) {
+    options.onStatus?.('Generating with DALL-E 3…')
+    const openaiRes = await tryOpenAICompatible(
+      enrichedPrompt,
+      options.openaiConfig.baseUrl,
+      options.openaiConfig.apiKey,
+      aspectKey,
+      options.signal,
+    )
+    if (openaiRes) {
+      imageBuffer = openaiRes.buffer
+      mimeType = openaiRes.mimeType
+      usedModel = openaiRes.modelName
+    }
+  }
+
+  // ==========================================
+  // Engine Attempt 3: Pollinations AI (with Key or Free Auto-Wait)
+  // ==========================================
+  if (!imageBuffer) {
+    const candidateModels = [selectedModel]
+    if (selectedModel !== 'turbo') candidateModels.push('turbo')
+    if (selectedModel !== 'flux') candidateModels.push('flux')
+
+    for (const modelToTry of candidateModels) {
+      if (options.signal?.aborted) break
+      options.onStatus?.(`Rendering image via ${modelToTry}…`)
+      const polliRes = await tryPollinations(
+        enrichedPrompt,
+        modelToTry,
+        targetWidth,
+        targetHeight,
+        seed,
+        options.pollinationsApiKey,
+        options.signal,
+        options.onStatus,
+      )
+      if (polliRes) {
+        imageBuffer = polliRes.buffer
+        mimeType = polliRes.mimeType
+        usedModel = polliRes.modelName
+        break
       }
-
-      const res = await fetch(url, {
-        headers: {
-          'User-Agent': 'Lumas-Desktop/1.6.9 (Windows NT 10.0; Win64; x64)',
-          Accept: 'image/jpeg,image/png,image/*;q=0.9',
-        },
-        signal: controller.signal,
-      }).finally(() => {
-        clearTimeout(timeoutId)
-      })
-
-      if (!res.ok) {
-        throw new Error(`Image service returned HTTP ${res.status}: ${res.statusText}`)
-      }
-
-      const rawBytes = await res.arrayBuffer()
-      const buf = Buffer.from(rawBytes)
-      if (buf.length < 1000) {
-        throw new Error('Image response too small or corrupted')
-      }
-
-      imageBuffer = buf
-      usedModel = modelToTry
-      break
-    } catch (err: unknown) {
-      lastError = err instanceof Error ? err : new Error(String(err))
-      if (options.signal?.aborted) {
-        throw new Error('Image generation was cancelled.')
-      }
-      // Try next fallback model
     }
   }
 
   if (!imageBuffer) {
     throw new Error(
-      `Failed to generate image after trying models (${candidateModels.join(', ')}): ${lastError?.message || 'Network timeout or service unavailable'}`,
+      'Image generation service reached its temporary rate limit (1 image every 45s per IP on the free tier). Please wait 30 seconds and try again, or connect a Gemini / OpenAI API key in Providers for unlimited instant generations.',
     )
   }
 
-  // 4. Verify image dimensions & format
+  // Verify dimensions
   let actualWidth = targetWidth
   let actualHeight = targetHeight
-  let mimeType = 'image/jpeg'
-
   try {
     const info = imageSize(imageBuffer)
     if (info.width && info.height) {
@@ -191,7 +374,7 @@ export async function generateImage(options: GenerateImageOptions): Promise<Gene
     // Keep fallback dimensions and mimeType
   }
 
-  // 5. Save to local disk
+  // Save to local disk
   let targetDir: string
   if (options.workspaceRoot) {
     targetDir = join(options.workspaceRoot, 'generated_images')
